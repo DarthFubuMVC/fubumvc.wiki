@@ -6,9 +6,20 @@
 
 
 
-        public void SetUp()
-        {
-            some other stuff in code
-        }
+
+            public ColumnExpression TimeAgo()
+            {
+                _column.DisplayText =
+                    (t, o) =>
+                    {
+                        var request = new GetStringRequest(_accessor, o, null)
+                        {
+                            Format = "{0:s}"
+                        };
+                        return _displayFormatter.GetDisplay(request);
+                    };
+
+                return UsingCustomFormatter("timeAgo");
+            }
 
 
