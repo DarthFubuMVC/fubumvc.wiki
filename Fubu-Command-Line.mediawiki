@@ -5,7 +5,7 @@
 `some code here`
 
 
-
+[code]
     public interface ISmartGrid
     {
         IEnumerable<EntityDTO> GetProjectedData(PagingOptions page);
@@ -14,3 +14,4 @@
         //JUST HERE FOR ST TESTS.  SEE COMMENT BELOW ABOUT FREAKING OUT.
         DataTable GetTableData(PagingOptions paging);
     }
+[/code]
