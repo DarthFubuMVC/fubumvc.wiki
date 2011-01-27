@@ -4,7 +4,8 @@
 3. 'install-pak' should probably also allow you to use the package name for PackageFile in the uninstall mode
 `some code here`
 
-
+<script src="https://gist.github.com/773757.js?file=Using%20FubuApplication">
+</script>
 
     public interface ISmartGrid
     {
