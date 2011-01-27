@@ -7,3 +7,9 @@
 ** Would register different types for contextual menu, links, etc.
 
 <script src="https://gist.github.com/773757.js?file=Using%20FubuApplication"></script>
+`
+public void SetUp()
+{
+
+}
+`
