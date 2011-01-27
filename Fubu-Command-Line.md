@@ -6,20 +6,11 @@
 
 
 
-
-            public ColumnExpression TimeAgo()
-            {
-                _column.DisplayText =
-                    (t, o) =>
-                    {
-                        var request = new GetStringRequest(_accessor, o, null)
-                        {
-                            Format = "{0:s}"
-                        };
-                        return _displayFormatter.GetDisplay(request);
-                    };
-
-                return UsingCustomFormatter("timeAgo");
-            }
-
-
+    public interface ISmartGrid
+    {
+        IEnumerable<EntityDTO> GetProjectedData(PagingOptions page);
+        int Count();
+        IList<GridColumnDefinition> Columns();
+        //JUST HERE FOR ST TESTS.  SEE COMMENT BELOW ABOUT FREAKING OUT.
+        DataTable GetTableData(PagingOptions paging);
+    }
