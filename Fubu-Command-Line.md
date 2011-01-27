@@ -6,9 +6,9 @@
 
 
 
-    public void SetUp()
-    {
-        some other stuff in code
-    }
+     public void SetUp()
+     {
+         some other stuff in code
+     }
 
 
