@@ -8,8 +8,8 @@
 
 <script src="https://gist.github.com/773757.js?file=Using%20FubuApplication"></script>
 `
-public void SetUp()
-{
+    public void SetUp()
+    {
 
-}
+    }
 `
