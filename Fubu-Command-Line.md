@@ -13,3 +13,10 @@
         DataTable GetTableData(PagingOptions paging);
     }
 </pre></code>
+
+```
+public void Something()
+{
+
+}
+```
