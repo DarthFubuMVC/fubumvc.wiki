@@ -10,12 +10,12 @@
 7.	FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
 8.	Model binding work over.  Remove all service location.  Enable runtime selection of binders.  Eliminate the Lambda model inside value converters.  Driven by feedback from writing custom binders and converters in FubuFastPack
 9.	Split up the GitHub repository. 
-    a. HtmlTags
-    b. FubuCore & FubuLocalization
-    c. FubuFastPack
-    d. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
-    e. FubuValidation and FubuMVC.Validation package
-f.	“Bottles”
+    1. HtmlTags
+    2. FubuCore & FubuLocalization
+    3. FubuFastPack
+    4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
+    5. FubuValidation and FubuMVC.Validation package
+    6.	“Bottles”
 10.	Release HtmlTags 1.0
 11.	Release FubuCore 1.0
 12.	Release Bottles 1.0
@@ -24,31 +24,34 @@ f.	“Bottles”
 15.	Cleanup  API between InvokePartial and Partial().  InvokePartial code sucks.
 16.	Remove Webforms support to a new project
 17.	Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding
-a.	Default policy for output that uses mimetype to decide how to output a model
+
+    1.   Default policy for output that uses mimetype to decide how to output a model
 18.	Documentation!!!
 19.	Add Xml comments to all public API’s
 20.	Guides
-a.	Model binding
-b.	Url / Route conventions
-c.	Url resolution
-d.	Html conventions
-e.	Action discovery
-f.	Working with BehaviorGraph
-g.	“Filters”
-h.	Building custom Behaviors
-i.	Bootstrapping and application
-j.	Authorization
-k.	Navigation
-l.	IoC integration
-m.	Building and using packages
-n.	Localization
-o.	Validation integration
-p.	Html helpers
+
+    1.	Model binding
+    1.	Url / Route conventions
+    1.	Url resolution
+    1.	Html conventions
+    1.	Action discovery
+    1.	Working with BehaviorGraph
+    1.	“Filters”
+    1.	Building custom Behaviors
+    1.	Bootstrapping and application
+    1.	Authorization
+    1.	Navigation
+    1.	IoC integration
+    1.	Building and using packages
+    1.	Localization
+    1.	Validation integration
+    1.	Html helpers
 21.	Flesh out default conventions for routes, html conventions, action selection
 22.	Script Manager improvements
-a.	“PageScript”
-b.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
-c.	Move url from _scripts/_images to _content/scripts, blah, blah, blah
+
+    1.	“PageScript”
+    1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
+    1.	Move url from _scripts/_images to _content/scripts, blah, blah, blah
 23.	Mono CI build.
 24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
 25.	Improve test coverage
@@ -59,21 +62,24 @@ c.	Move url from _scripts/_images to _content/scripts, blah, blah, blah
 ##Medium Term
 1.	Redo the Url/Route conventions (???)
 2.	Integrate fubu “Bottles” support with either Nuget or OpenWrap
-a.	Package dependencies
-b.	Package ordering
+
+    1.	Package dependencies
+    1.	Package ordering
 3.	Razor view engine integration
 4.	AutoFac integration
 5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”
 6.	XSS and anti-forgery token (already in progress though)
 7.	Improved Diagnostics Package
-a.	New package using Spark, jquery, CSS to make the UI easier to use
-b.	Write more contextual info to the FubuDebug page
-c.	Better diagnostics for Ajax endpoints and POST’s
+
+    1.	New package using Spark, jquery, CSS to make the UI easier to use
+    1.	Write more contextual info to the FubuDebug page
+    1.	Better diagnostics for Ajax endpoints and POST’s
 8.	Advanced ScriptManager
-a.	CoffeeScript integration
-b.	LESS integration
-c.	CSS/Script compression recipes
-d.	Cdn.google.com (and analogues) integration
+
+    1.	CoffeeScript integration
+    1.	LESS integration
+    1.	CSS/Script compression recipes
+    1.	Cdn.google.com (and analogues) integration
 
 
 
