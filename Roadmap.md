@@ -46,7 +46,7 @@
     1.	Localization
     1.	Validation integration
     1.	Html helpers
-21.	Flesh out default conventions for routes, html conventions, action selection
+21.	Flesh out default conventions for routes, html conventions, action selection. FubuRegistry on a new project should be as empty as possible
 22.	Script Manager improvements
 
     1.	“PageScript”
