@@ -10,7 +10,7 @@
 7.	FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
 8.	Model binding work over.  Remove all service location.  Enable runtime selection of binders.  Eliminate the Lambda model inside value converters.  Driven by feedback from writing custom binders and converters in FubuFastPack
 9.	Split up the GitHub repository. 
-a.	HtmlTags
+  1.	HtmlTags
 b.	FubuCore & FubuLocalization
 c.	FubuFastPack
 d.	FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
