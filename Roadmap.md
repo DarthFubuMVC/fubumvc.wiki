@@ -56,7 +56,7 @@
 24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
 25.	Improve test coverage
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
-
+27. Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
 
 
 ##Medium Term
