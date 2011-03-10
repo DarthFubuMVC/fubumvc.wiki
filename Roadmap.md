@@ -1,9 +1,9 @@
 # Roadmap
 
 ## Fubu 1.0 Release
-1.	New solution / new project / new package project “warmup” commands
+1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrill)**
 2.	Self-deploying fubu story (being done as part of Dovetail project)
-3.	Spark cleanup
+3.	Spark cleanup ** In progress (Josh Arnold) **
 4.	Dovetail team to convert “blue” codebase to FubuValidation
 5.	Move Dovetail  “crud” infrastructure to FubuFastPack
 6.	Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work
@@ -16,7 +16,7 @@
     4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
     5. FubuValidation and FubuMVC.Validation package
     6.	“Bottles”
-10.	Release HtmlTags 1.0
+10.	Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
 11.	Release FubuCore 1.0
 12.	Release Bottles 1.0
 13.	Windsor integration – precursor is Jeremy writing up a guide and/or automation tests for container compliance.
@@ -68,7 +68,7 @@
 3.	Razor view engine integration
 4.	AutoFac integration
 5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”
-6.	XSS and anti-forgery token (already in progress though)
+6.	XSS and anti-forgery token ** In progress **
 7.	Improved Diagnostics Package
 
     1.	New package using Spark, jquery, CSS to make the UI easier to use
