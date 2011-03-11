@@ -69,7 +69,7 @@
 4.	AutoFac integration
 5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”
 6.	XSS and anti-forgery token ** In progress **
-7.	Improved Diagnostics Package
+7.	Improved Diagnostics Package ** In progress (Josh Arnold) **
 
     1.	New package using Spark, jquery, CSS to make the UI easier to use
     1.	Write more contextual info to the FubuDebug page
