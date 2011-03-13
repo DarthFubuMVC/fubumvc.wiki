@@ -51,8 +51,8 @@
 
     1.	“PageScript”
     1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
-    1.	Move url from _scripts/_images to _content/scripts, blah, blah, blah
-23.	Mono CI build.
+    1.	Move url from _scripts/_images to _content/scripts, **Done**
+23.	Mono CI build. **In progress**
 24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
 25.	Improve test coverage
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
