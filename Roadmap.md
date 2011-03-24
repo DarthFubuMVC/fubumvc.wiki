@@ -4,11 +4,11 @@
 1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrell)**
 2.	Self-deploying fubu story (being done as part of Dovetail project)
 3.	Spark cleanup ** In progress (Josh Arnold) **
-4.	Dovetail team to convert “blue” codebase to FubuValidation
-5.	Move Dovetail  “crud” infrastructure to FubuFastPack
-6.	Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work
+4.	Dovetail team to convert “blue” codebase to FubuValidation ** In progress (Jeremy) **
+5.	Move Dovetail  “crud” infrastructure to FubuFastPack ** In progress (Jeremy) **
+6.	Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work ** In progress (Jeremy) **
 7.	FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
-8.	Model binding work over.  Remove all service location.  Enable runtime selection of binders.  Eliminate the Lambda model inside value converters.  Driven by feedback from writing custom binders and converters in FubuFastPack
+8.	Model binding work over.  Remove all service location.  Enable runtime selection of binders.  Eliminate the Lambda model inside value converters.  Driven by feedback from writing custom binders and converters in FubuFastPack ** In progress (Jeremy) **
 9.	Split up the GitHub repository. 
     1. HtmlTags **DONE**
     2. FubuCore & FubuLocalization
