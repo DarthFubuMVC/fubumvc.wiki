@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Fubu 1.0 Release
-1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrill)**
+1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrell)**
 2.	Self-deploying fubu story (being done as part of Dovetail project)
 3.	Spark cleanup ** In progress (Josh Arnold) **
 4.	Dovetail team to convert “blue” codebase to FubuValidation
