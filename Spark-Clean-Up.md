@@ -17,7 +17,7 @@
 
 ## View Rendering  
 
-* Implement caching of spark compilation
+* Implement caching of spark compilation (ISparkViewEntry)
 
 ## Ideas
 
