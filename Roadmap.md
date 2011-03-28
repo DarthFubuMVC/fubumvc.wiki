@@ -3,7 +3,7 @@
 ## Fubu 1.0 Release
 1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrell)**
 2.	Self-deploying fubu story (being done as part of Dovetail project)
-3.	Spark cleanup ** In progress (Josh Arnold) **
+3.	Spark cleanup ** In progress (Josh Arnold, Alex, Jaime) **
 4.	Dovetail team to convert “blue” codebase to FubuValidation ** Done **
 5.	Move Dovetail  “crud” infrastructure to FubuFastPack ** Done **
 6.	Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work ** In progress (Jeremy) **
@@ -52,7 +52,7 @@
     1.	“PageScript”
     1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
     1.	Move url from _scripts/_images to _content/scripts, **Done**
-23.	Mono CI build. **In progress**
+23.	Mono CI build. **In progress (Alex / Dale)**
 24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
 25.	Improve test coverage
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
@@ -67,8 +67,8 @@
     1.	Package ordering
 3.	Razor view engine integration
 4.	AutoFac integration
-5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”
-6.	XSS and anti-forgery token ** In progress **
+5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** In progress (Alex) **
+6.	XSS and anti-forgery token ** Done **
 7.	Improved Diagnostics Package ** In progress (Josh Arnold) **
 
     1.	New package using Spark, jquery, CSS to make the UI easier to use
