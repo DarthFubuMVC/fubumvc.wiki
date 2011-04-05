@@ -17,7 +17,7 @@ Implies that focus needs to be on keeping the spark settings pieces and everythi
 
 * Spark defaults (provided by spark as a package) should bake in "default conventions" that then get baked into Fubu via our activation mechanism.
 
-**Note:** Timing is the tricky part of all of this. We need to get the model into the FubuRegistry before the graph is gets built up.
+**Note:** Timing is the tricky part of all of this. We need to get the model into the FubuRegistry before the graph is gets built up. IActivator seems not the proper solution as these run after the graph is built up.
 
 ## View Discovery in Packages
 
