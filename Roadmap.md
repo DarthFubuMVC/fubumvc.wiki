@@ -60,12 +60,12 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Move Dovetail  “crud” infrastructure to FubuFastPack
 * Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work
 * Model binding work over.  Remove all service location.  Enable runtime selection of binders.  Eliminate the Lambda model inside value converters.  Driven by feedback from writing custom binders and converters in FubuFastPack
-* Move script manager url from _scripts/_images to _content/scripts, **Done**
-* XSS and anti-forgery token ** Done **
+* Move script manager url from _scripts/_images to _content/scripts
+* XSS and anti-forgery token
+* Moved HtmlTags to a separate repository
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
-* Moved HtmlTags to a separate repository
 * IoC integration guidelines and acceptance tests
 * Windsor integration
 
