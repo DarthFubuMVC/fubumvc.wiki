@@ -2,7 +2,7 @@
 
 ## Fubu 1.0 Release
 1.	New solution / new project / new package project “warmup” commands **In Progress (Sam Merrell)**
-2.	Self-deploying fubu story (being done as part of Dovetail project)
+2.	Self-deploying fubu story (being done as part of Dovetail project) ** In Progress **
 3.	Spark cleanup ** In progress (Josh Arnold, Alex, Jaime) **
 4.	Dovetail team to convert “blue” codebase to FubuValidation ** Done **
 5.	Move Dovetail  “crud” infrastructure to FubuFastPack ** Done **
@@ -15,19 +15,18 @@
     3. FubuFastPack
     4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
     5. FubuValidation and FubuMVC.Validation package
-    6.	“Bottles”
+    6.	“Bottles” ** Pulled out in a branch **
 10.	Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
 11.	Release FubuCore 1.0
 12.	Release Bottles 1.0
-13.	Windsor integration – precursor is Jeremy writing up a guide and/or automation tests for container compliance.
-14.	Remove service location from html conventions
+13.	Windsor integration – precursor is Jeremy writing up a guide and/or automation tests for container compliance. ** Delayed **
 15.	Cleanup  API between InvokePartial and Partial().  InvokePartial code sucks.
 16.	Remove Webforms support to a new project
 17.	Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding
 
     1.   Default policy for output that uses mimetype to decide how to output a model
 18.	Documentation!!!
-19.	Add Xml comments to all public API’s
+19.	Add Xml comments to all public API’s ** In progress **
 20.	Guides
 
     1.	Model binding
