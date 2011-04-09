@@ -10,10 +10,12 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. Spark cleanup ** Josh Arnold, Alex, Jaime **
 1. Pull Packaging into the new "Bottles" project and repository
 1. Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
-17. **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
-23.	Mono CI build. **Alex / Dale**
-7.	Improved Diagnostics Package ** Josh Arnold **
-5.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
+1. **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
+1.	Mono CI build. **Alex / Dale**
+1.	Improved Diagnostics Package ** Josh Arnold **
+1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
+1.	(Split the repository) “Bottles” ** Pulled out in a branch **
+1.	Add Xml comments to all public API’s ** Jeremy **
 
 ### TODO
 1. Split the repository
@@ -21,14 +23,12 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     3. FubuFastPack
     4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
     5. FubuValidation and FubuMVC.Validation package
-    6.	“Bottles” ** Pulled out in a branch **
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
 15. Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
 16.	Remove Webforms support to a new project
 17. Razor support -- pending the Spark cleanup work so we can reuse the pattern
 18.	Documentation!!!
-19.	Add Xml comments to all public API’s ** In progress **
 20.	Guides
     1.	Model binding
     1.	Url / Route conventions
