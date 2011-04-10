@@ -14,7 +14,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1.	Mono CI build. **Alex / Dale**
 1.	Improved Diagnostics Package ** Josh Arnold **
 1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
-1.	(Split the repository) “Bottles” ** Pulled out in a branch **
 1.	Add Xml comments to all public API’s ** Jeremy **
 
 ### TODO
