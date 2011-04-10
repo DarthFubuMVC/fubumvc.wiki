@@ -55,6 +55,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 25.	Improve test coverage
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
 27. Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
+28. Eliminate all the TODO's in the codebase
+29. Deal with any ignored tests.  Eliminate them if they don't add any value
+30. Add StoryTeller tests to the CI build.  
 
 ### Completed
 * Dovetail team to convert “blue” codebase to FubuValidation
