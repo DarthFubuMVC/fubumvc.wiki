@@ -18,6 +18,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1.	Add Xml comments to all public API’s ** Jeremy **
 
 ### TODO
+1. Review of all the Http abstractions
 1. Split the repository
     2. FubuCore & FubuLocalization
     3. FubuFastPack
