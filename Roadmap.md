@@ -14,6 +14,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1.	Improved Diagnostics Package ** Josh Arnold **
 1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
 1.	Add Xml comments to all public API’s ** Jeremy **
+1. Type scanning for service registrations.  Basically putting StructureMap's AssemblyScanner over FubuRegistry for IoC neutral way of registering services ** Josh Arnold (already in diagnostics package, just needs to be moved and tested more) **
 
 ### TODO
 1. Review of all the Http abstractions
@@ -57,6 +58,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 29. Deal with any ignored tests.  Eliminate them if they don't add any value
 30. Add StoryTeller tests to the CI build.  
 31. Review all FubuRegistry public API's
+32. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection
+33. Add a shortcut for easier conversion registration to FubuRegistry
+34. Fix conversion problems with CurrentRequest in model binding
 
 ### Completed
 * Dovetail team to convert “blue” codebase to FubuValidation
