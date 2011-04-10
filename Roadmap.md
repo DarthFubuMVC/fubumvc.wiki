@@ -10,7 +10,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. Spark cleanup ** Josh Arnold, Alex, Jaime **
 1. Pull Packaging into the new "Bottles" project and repository
 1. Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
-1. **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
 1.	Mono CI build. **Alex / Dale**
 1.	Improved Diagnostics Package ** Josh Arnold **
 1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
@@ -67,6 +66,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Move script manager url from _scripts/_images to _content/scripts
 * XSS and anti-forgery token
 * Moved HtmlTags to a separate repository
+* **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
