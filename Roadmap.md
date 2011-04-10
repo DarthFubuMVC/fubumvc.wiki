@@ -58,6 +58,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 28. Eliminate all the TODO's in the codebase
 29. Deal with any ignored tests.  Eliminate them if they don't add any value
 30. Add StoryTeller tests to the CI build.  
+31. Review all FubuRegistry public API's
 
 ### Completed
 * Dovetail team to convert “blue” codebase to FubuValidation
