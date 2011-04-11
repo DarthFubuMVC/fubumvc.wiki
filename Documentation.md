@@ -13,19 +13,19 @@
     7. How a FubuMVC application is bootstrapped
 5. Model Binding
     1. Resolving objects from Http request data
-    1. Default Capabilities
-    1. Extending model binding
+    2. Default Capabilities
+    3. Extending model binding
 6. IoC Integration
     1. Compliance guide for IoC integration
-    1. Understanding the ObjectDef model
-    1. Registering IoC services
-    1. Using StructureMap with FubuMVC
+    2. Understanding the ObjectDef model
+    3. Registering IoC services
+    4. Using StructureMap with FubuMVC
 7. Common FubuMVC Services
     1. Passing and tracking state within a request (IFubuRequest)
-    1. Converting string values (IObjectConverter)
-    1. Accessing the Http request
-    1. Writing to the Http response
-    1. Resolving types
+    2. Converting string values (IObjectConverter)
+    3. Accessing the Http request
+    4. Writing to the Http response
+    5. Resolving types
 8. Routes and Url's
     1. Explicitly configuring routes
     2. Conventional routes and route policies
