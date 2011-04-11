@@ -1,4 +1,4 @@
-# Table of Contents
+# Documentation
 
 1. [[Getting FubuMVC]]
 2. Getting Started
