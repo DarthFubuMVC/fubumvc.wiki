@@ -38,7 +38,7 @@
     1. Authorization
     1. Modeling Routes and Url's
 1. Interacting with Http
-1. [Bootstrapping[Bootstrapping a FubuMVC Application]]
+1. [[Bootstrapping]] a FubuMVC Application
 1. Configuration and Registration
     1. Working with conventions and policies
         1. Writing Custom Conventions or Policies
