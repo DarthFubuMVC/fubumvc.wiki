@@ -5,12 +5,12 @@
 3. Features
 4. Architecture
     1. “One model in, one model out”
-    1. Composable Runtime Pipeline
-    1. Configuration Model 
-    1. Conventions, conventions, conventions!
-    1. IoC Integration
-    1. How a request is handled in FubuMVC
-    1. How a FubuMVC application is bootstrapped
+    2. Composable Runtime Pipeline
+    3. Configuration Model 
+    4. Conventions, conventions, conventions!
+    5. IoC Integration
+    6. How a request is handled in FubuMVC
+    7. How a FubuMVC application is bootstrapped
 5. Model Binding
     1. Resolving objects from Http request data
     1. Default Capabilities
