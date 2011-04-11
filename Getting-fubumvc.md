@@ -1,6 +1,7 @@
 # Getting FubuMVC
 
-TODO
+## TODO
+
 * Where and how to download the FubuMVC sourc
 * how to build the source code
 * install gems
