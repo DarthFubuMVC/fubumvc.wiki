@@ -25,6 +25,7 @@
     1. Converting string values (IObjectConverter)
     1. Accessing the Http request
     1. Writing to the Http response
+    1. Resolving types
 1. Routes and Url's
     1. Explicitly configuring routes
     1. Conventional routes and route policies
@@ -42,9 +43,12 @@
     1. Container Facilities
     1. Integration with Bottles
 1. Configuration and Registration
-    1. FubuRegistry
-    1. 
     1. Working with conventions and policies
-        1. 
-    1. Writing Custom Conventions or Policies
-    1. Registration DSL
+        1. Writing Custom Conventions or Policies
+        1. Action discovery
+        1. View attachment conventions
+        1. Output conventions
+        1. Default conventions
+        1. Applying wrappers or filters
+    1. Explicit registration
+
