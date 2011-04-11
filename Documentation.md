@@ -36,9 +36,9 @@
 10. [[Bootstrapping]] a FubuMVC Application
 11. The Configuration Model
     1. The BehaviorGraph
-    1. BehaviorNode's 
-    1. Authorization
-    1. Modeling Routes and Url's
+    2. BehaviorNode's 
+    3. Authorization
+    4. Modeling Routes and Url's
 12. Configuration and Registration
     1. Working with conventions and policies
         1. Writing Custom Conventions or Policies
