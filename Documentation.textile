@@ -1,8 +1,8 @@
 h1. Table of Contents
 
 
-#	Getting FubuMVC
-    #	Forking and downloading the code
+# Getting FubuMVC
+    # Forking and downloading the code
 b.	Building the source
 c.	Download official binaries
 2.	Getting Started
