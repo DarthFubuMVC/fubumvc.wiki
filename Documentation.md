@@ -38,10 +38,7 @@
     1. Authorization
     1. Modeling Routes and Url's
 1. Interacting with Http
-1. Bootstrapping a FubuMVC Application
-    1. FubuApplication
-    1. Container Facilities
-    1. Integration with Bottles
+1. [[Bootstrapping a FubuMVC Application]]
 1. Configuration and Registration
     1. Working with conventions and policies
         1. Writing Custom Conventions or Policies
@@ -51,4 +48,5 @@
         1. Default conventions
         1. Applying wrappers or filters
     1. Explicit registration
+1. 
 
