@@ -33,7 +33,7 @@
     4. _Open_ or _Templated_ Url's
     5. Url forwarding
 9. Interacting with Http
-10. [[Bootstrapping]] a FubuMVC Application
+1. [[Bootstrapping]] a FubuMVC Application
 11. The Configuration Model
     1. The BehaviorGraph
     2. BehaviorNode's 
