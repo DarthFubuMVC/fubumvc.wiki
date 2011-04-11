@@ -28,10 +28,10 @@
     1. Resolving types
 8. Routes and Url's
     1. Explicitly configuring routes
-    1. Conventional routes and route policies
-    1. Resolving Url's
-    1. _Open_ or _Templated_ Url's
-    1. Url forwarding
+    2. Conventional routes and route policies
+    3. Resolving Url's
+    4. _Open_ or _Templated_ Url's
+    5. Url forwarding
 9. Interacting with Http
 10. [[Bootstrapping]] a FubuMVC Application
 11. The Configuration Model
