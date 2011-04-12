@@ -7,7 +7,7 @@ FubuMVC was built to be IoC agnostic, so fear not if you don't want to or can't 
 
 ## Assumptions and Requirements for IoC Behavior
 
-### Arbitrary concrete types -- FubuMVC assumes that an IoC container can resolve 
+**Arbitrary concrete types** -- FubuMVC assumes that an IoC container can resolve arbitrary concrete types upon request, regardless of whether or not that concrete type has been explicitly registered with the IoC container.
 
 
 ### Common Service Locator -- The CSL [LINK] library is used to provide a service locator gateway in some of the internals.  The IoC container must be able to resolve a CSL facade in constructor functions like this:
