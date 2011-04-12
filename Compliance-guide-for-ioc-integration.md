@@ -5,8 +5,14 @@ FubuMVC extensively uses the power of your IoC container, more so that other .Ne
 FubuMVC was built to be IoC agnostic, so fear not if you don't want to or can't use StructureMap on your project.  If an IoC integration isn't already available for your container of choice, this guide will walk you through creating a new IoC integration with FubuMVC. 
 
 
-## Assumptions about IoC Behavior
+## Assumptions and Requirements for IoC Behavior
 
+### Arbitrary concrete types -- FubuMVC assumes that an IoC container can resolve 
+
+
+### Common Service Locator -- The CSL [LINK] library is used to provide a service locator gateway in some of the internals.  The IoC container must be able to resolve a CSL facade in constructor functions like this:
+
+ 
 
 
 ## Services that must be scoped per web request
