@@ -24,7 +24,18 @@ FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC 
 ```
 
 
-### Common Service Locator -- The CSL [LINK] library is used to provide a service locator gateway in some of the internals.  The IoC container must be able to resolve a CSL facade in constructor functions like this:
+**Common Service Locator** -- The CSL [LINK] library is used to provide a service locator gateway in some of the internals.  The IoC container must be able to resolve a CSL facade in constructor functions like this:
+
+```
+        // IServiceLocator should be injected into the constructor as
+        // a dependency
+        public DisplayFormatter(IServiceLocator locator, Stringifier stringifier)
+        {
+            _locator = locator;
+            _stringifier = stringifier;
+        }
+```
+
 
  
 
