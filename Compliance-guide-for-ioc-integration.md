@@ -6,7 +6,7 @@ FubuMVC was built to be IoC agnostic.  If an IoC integration isn't already avail
 
 At a high level, you can integrate an IoC tool with FubuMVC by:
 
-1. Building a new IContainerFacility to manage registering services into the container.  Your ContainerFacility will have to "know" how to translate FubuMVC's ObjectDef model into the correct IoC container configuration
+1. Implementing a new IContainerFacility class
 1. Create a new IBehaviorFactory class
 1. Register a Common Service Locator adapter for the IoC container
 
