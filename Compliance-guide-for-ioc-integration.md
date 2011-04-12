@@ -52,15 +52,6 @@ FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC 
 ```
  
 
-## Setter Injection
-
-Jeremy believes that setter injection [LINK] is evil, but some of it has leaked into FubuMVC here and there.  If your IoC container supports "setter injection policies" like StructureMap (Ninject does as well), you may want to always set these properties:
-
-1. BasicBehavior.InsideBehavior -- Any concrete type inheriting from "BasicBehavior" will have a public property called InsideBehavior.  This property needs to be explicitly configured in the IoC container.  See the section in this page on BehaviorNode's.
-1. Any public setter of type IServiceLocator (from the CSL) -- this might not be necessary
-1. Any public setter declared by FubuPage -- this can be eliminated by using custom WebFormsControlBuilder's [LINK]
-
-
 
 ## Services that must be scoped per web request
 
