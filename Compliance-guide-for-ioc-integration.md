@@ -77,7 +77,7 @@ FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC 
             }
 ```
 
-## Services that must be scoped per web request
+## Service Scoping
 
 
 ## Creating an IContainerFacility
