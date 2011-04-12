@@ -36,7 +36,20 @@ FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC 
         }
 ```
 
+**IEnumerable<T> / IList<T> Dependencies** -- There are a couple FubuMVC services that have constructor arguments that take either an IList or an IEnumerable of T.  While the ObjectDef model certainly allows you to explicitly configure these how these constructor arguments will be resolved, FubuMVC takes advantage of the fact that StructureMap (and other tools) will fill the argument with every possible instance of T configured in the container:
 
+```
+        // When ModelBinderCache is resolved by the IoC container, the container should fill the "binders" argument
+        // with every possible instance/component of IModelBinder registered with the IoC container
+        public ModelBinderCache(IEnumerable<IModelBinder> binders, IPropertyBinderCache propertyBinders, ITypeDescriptorCache types)
+        {
+            // DO NOT put the standard model binder at top
+            _binders.AddRange(binders.Where(x => !(x is StandardModelBinder)));
+            _binders.Add(new StandardModelBinder(propertyBinders, types));
+
+            _cache.OnMissing = type => _binders.FirstOrDefault(x => x.Matches(type));
+        }
+```
  
 
 
