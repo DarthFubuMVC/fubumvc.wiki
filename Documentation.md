@@ -16,10 +16,10 @@
     2. Default Capabilities
     3. Extending model binding
 6. [[IoC Integration]]
-    1. Compliance guide for IoC integration
-    2. Understanding the ObjectDef model
+    1. [[Compliance guide for IoC integration]]
+    2. Understanding the [[ObjectDef]] model
     3. Registering IoC services
-    4. Using StructureMap with FubuMVC
+    4. Using [[StructureMap with FubuMVC]]
 7. Common FubuMVC Services
     1. Passing and tracking state within a request (IFubuRequest)
     2. Converting string values (IObjectConverter)
