@@ -4,6 +4,12 @@ FubuMVC extensively uses the power of your IoC container, more so that other .Ne
 
 FubuMVC was built to be IoC agnostic.  If an IoC integration isn't already available for your container of choice, this guide will walk you through creating a new IoC integration with FubuMVC. 
 
+At a high level, you can integrate an IoC tool with FubuMVC by:
+
+1. Building a new IContainerFacility to manage registering services into the container.  Your ContainerFacility will have to "know" how to translate FubuMVC's ObjectDef model into the correct IoC container configuration
+1. Create a new IBehaviorFactory class
+1. Register a Common Service Locator adapter for the IoC container
+
 
 ## Assumptions and Requirements for IoC Behavior
 
@@ -51,7 +57,25 @@ FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC 
         }
 ```
  
+**Interception or Decorators** -- Using request tracing [LINK] with the diagnostics requires the IoC container to apply some interception or decorators to all instances created of IActionBehavior if the diagnostic level is turned up for request tracing.  For example, the StructureMap implementation is:
 
+```
+            if (diagnosticLevel == DiagnosticLevel.FullRequestTracing)
+            {
+                _container.Configure(x =>
+                {
+                    x.For<IActionBehavior>().EnrichAllWith((context, behavior) =>
+                    {
+                        if (behavior is BehaviorTracer || behavior is DiagnosticBehavior) return behavior;
+
+                        var tracer = context.GetInstance<BehaviorTracer>();
+                        tracer.Inner = behavior;
+
+                        return tracer;
+                    });
+                });
+            }
+```
 
 ## Services that must be scoped per web request
 
