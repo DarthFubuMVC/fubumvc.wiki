@@ -15,7 +15,7 @@
     1. Resolving objects from Http request data
     2. Default Capabilities
     3. Extending model binding
-6. IoC Integration
+6. [[IoC]Integration]
     1. Compliance guide for IoC integration
     2. Understanding the ObjectDef model
     3. Registering IoC services
