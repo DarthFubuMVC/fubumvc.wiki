@@ -7,9 +7,21 @@ FubuMVC was built to be IoC agnostic.  If an IoC integration isn't already avail
 
 ## Assumptions and Requirements for IoC Behavior
 
-FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC usage in FubuMVC is admittedly skewed to StructureMap's behavior and characteristics.  Before you integrate FubuMVC with a new IoC container, 
+FubuMVC was originated by the core StructureMap [LINK] team and much of the IoC usage in FubuMVC is admittedly skewed to StructureMap's behavior.  Before you integrate FubuMVC with a new IoC container, make sure your IoC tool can behave according to these assumptions (some IoC tools require optional addon's or configurations to do these things):
 
-**Arbitrary concrete types** -- FubuMVC assumes that an IoC container can resolve arbitrary concrete types upon request, regardless of whether or not that concrete type has been explicitly registered with the IoC container.
+**Arbitrary concrete types** -- FubuMVC assumes that an IoC container can resolve arbitrary concrete types upon request, regardless of whether or not that concrete type has been explicitly registered with the IoC container:
+
+```
+    public class ArbitraryConcreteClass
+    {
+        // I should be able to resolve or "get" this from 
+        // the IoC container, with the IService dependency resolved,
+        // without having to explicitly register ArbitraryConcreteClass
+        public ArbitraryConcreteClass(IService dependency)
+        {
+        }
+    }
+```
 
 
 ### Common Service Locator -- The CSL [LINK] library is used to provide a service locator gateway in some of the internals.  The IoC container must be able to resolve a CSL facade in constructor functions like this:
