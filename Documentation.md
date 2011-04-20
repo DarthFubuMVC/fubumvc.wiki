@@ -28,7 +28,7 @@
     5. Resolving types
 1. Routes and Url's
     1. Explicitly configuring routes
-    2. [Conventional routes and route policies]
+    2. [[Conventional routes and route policies]]
     3. Resolving Url's
     4. _Open_ or _Templated_ Url's
     5. Url forwarding
