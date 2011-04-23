@@ -33,11 +33,7 @@ namespace FubuMVC.HelloWorld.Controllers.Home
     {
         public HomeViewModel Home(HomeInputModel model)
         {
-            return new HomeViewModel
-            {
-                Text = "Hello, world.",
-                CurrentUrl = model.Url
-            };
+            return new HomeViewModel();
         }
     }
 }
@@ -47,3 +43,4 @@ Would be the route:
 
 ``` fubumvc/helloworld/controllers/home/home ```
 
+## Route Options
