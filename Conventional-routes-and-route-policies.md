@@ -51,37 +51,39 @@ In your [[FubuRegistry]], using the ```Routes``` statement, you can chain a numb
 
 #### Manipulating the namespace portion of the route
 * ```IgnoreNamespaceText``` Removes all or a portion of the namespace section of the route. For example, if you ignore ```fubumvc.helloworld``` then the example route mentioned above would be shortened to ```controllers/home/home ```. Corresponding unit test: [RouteDefinitionResolverTester.build_route_with_a_namespace_ignore()](https://github.com/DarthFubuMVC/fubumvc/blob/master/src/FubuMVC.Tests/Registration/Conventions/RouteDefinitionResolverTester.cs#L189)
-
 * ```IgnoreNamespaceForUrlFrom<T>``` Removes all or a portion of the namespace section of the route using the entire namespace from a given class ```T``` as the pattern to remove. You can use this to reference a controller or a simple empty marker class in the parent namespace as your controllers to remove that portion of the namespace from your routes.
+* ```IgnoreControllerFolderName```
+* ```IgnoreControllerNamespaceEntirely```
 
 #### Manipulating the class portion of the route
 * ```IgnoreClassSuffix``` Ignores a portion of the class name when constructing the route URL. For example, the "Controller" portion of "HomeController". Corresponding unit test: [RouteDefinitionResolverTester.build_route_when_ignoring_suffix_of_controller_name()](https://github.com/DarthFubuMVC/fubumvc/blob/master/src/FubuMVC.Tests/Registration/Conventions/RouteDefinitionResolverTester.cs#L302)
 * ```IgnoreClassNameForType<T>``` Ignores the entire name of the class specified by ```T``` when constructing the route URL. This is useful if you don't want the class containing the action method to appear in the route URL.
+* ```IgnoreControllerNamesEntirely```
 
 #### Manipulating the method portion of the route
-* IgnoreMethodsNamed
-* IgnoreMethodSuffix
+* ```IgnoreMethodsNamed```
+* ```IgnoreMethodSuffix```
 
-* IgnoreSpecificInputForInputTypeAndMethod
-* IgnoreInputsForInputTypeAndMethod
-* IgnoreControllerFolderName
-* IgnoreControllerNamesEntirely
-* IgnoreControllerNamespaceEntirely
-* AppendClassesWith(actioncall filter, patten)
-* AppendAllClassesWith(pattern)
-* ModifyRouteDefinitions
-* ForInputTypesOf<T>...RouteInputFor
-* ForInputTypesAndMethods(filter)
+#### Manipulating the input parameter portion of the route
+* ```IgnoreSpecificInputForInputTypeAndMethod```
+* ```IgnoreInputsForInputTypeAndMethod```
 
+#### One-off, special case manipulations
+* ```AppendClassesWith(actioncall filter, patten)```
+* ```AppendAllClassesWith(pattern)```
+* ```ModifyRouteDefinitions```
+* ```ForInputTypesOf<T>...RouteInputFor```
+* ```ForInputTypesAndMethods(filter)```
 
 ### Constraining route via HTTP properties
-* ConstrainToHttpMethod
+* ```ConstrainToHttpMethod```
 
+### Defining custom route URL policies
+* ```UrlPolicy(type)```
+* ```UrlPolicy<T>```
 
-
-* UrlPolicy
-* UrlPolicy
-* HomeIs<Controller>(action)
-* HomeIs<InputType>()
+### Establishing which controller handles the ```/``` route
+* ```HomeIs<Controller>(action)```
+* ```HomeIs<InputType>()```
 
 
