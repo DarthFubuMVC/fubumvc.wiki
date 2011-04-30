@@ -8,7 +8,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. New solution / new project / new package project “warmup” commands **Sam Merrell**
 1. Fubu "Continuous Delivery" recipes based on "Bottles" (the packaging) ** Team Dovetail **
 1. Spark cleanup ** Josh Arnold, Alex, Jaime **
-1. Pull Packaging into the new "Bottles" project and repository
 1. Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
 1.	Mono CI build. **Alex / Dale**
 1.	Improved Diagnostics Package ** Josh Arnold **
@@ -71,6 +70,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * XSS and anti-forgery token
 * Moved HtmlTags to a separate repository
 * **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
+* Pull Packaging into the new "Bottles" project and repository
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
