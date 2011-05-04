@@ -25,7 +25,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
 15. Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
-16.	Remove Webforms support to a new project
 17. Razor support -- pending the Spark cleanup work so we can reuse the pattern
 18.	Documentation!!!
 20.	Guides
@@ -71,6 +70,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Moved HtmlTags to a separate repository
 * **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
 * Pull Packaging into the new "Bottles" project and repository
+* Remove Webforms support to a new project
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
