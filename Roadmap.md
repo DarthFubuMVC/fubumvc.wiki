@@ -48,6 +48,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 22.	Script Manager improvements
     1.	“PageScript” -- automatically push PageScript("name.js") to the bottom of the dep. graph
     1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
+    1.  option to validate the script graph (make sure files it refers to exist)
 24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
 25.	Improve test coverage
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
