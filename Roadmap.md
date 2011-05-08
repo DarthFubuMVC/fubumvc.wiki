@@ -13,7 +13,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1.	Improved Diagnostics Package ** Josh Arnold **
 1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
 1.	Add Xml comments to all public API’s ** Jeremy **
-1. Type scanning for service registrations.  Basically putting StructureMap's AssemblyScanner over FubuRegistry for IoC neutral way of registering services ** Josh Arnold (already in diagnostics package, just needs to be moved and tested more) **
+ **
 
 ### TODO
 1. Review of all the Http abstractions
@@ -72,6 +72,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * **Simple** Content negotiation support in ObjectResolver.  Choose serialization or model binding dependent upon mimetype of request, default to model binding.  Not trying to play a fullblown "FubuRest" card ** Jeremy **
 * Pull Packaging into the new "Bottles" project and repository
 * Remove Webforms support to a new project
+* Type scanning for service registrations.  Basically putting StructureMap's AssemblyScanner over FubuRegistry for IoC neutral way of registering services
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
