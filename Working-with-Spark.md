@@ -1,13 +1,14 @@
-# Intro
+# Working with Spark
 
 The Spark support in FubuMVC is
 
  - Conventional.
  - Allows for configuration
  - Pluggability
- - ...
 
  - Note: We do not support all spark features that are mentioned in the [spark documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
+
+ - Package support.
 
 ##How to use it
 
@@ -28,12 +29,6 @@ This implies that you are free to organize your views by placing them in the sam
 
 [Mention diagnostics: what we log during bootstrapping]
 
-# Packages
-
- - Master page.
- - Bindings.
- - Conventions.
-
 #Master pages
 
   - Master page search algorithm:...
@@ -44,9 +39,12 @@ This implies that you are free to organize your views by placing them in the sam
   - Explicit master page : ```<use master="Admininistration"/>```
   - Suppressing master page : ```<use master=""/>``` entails that no master page is used.
 
+  - Packages
+
 # Bindings
   
    - Bindings search algorithm:...
+   - Packages
    - Overrulings
 
 # Render strategies:
