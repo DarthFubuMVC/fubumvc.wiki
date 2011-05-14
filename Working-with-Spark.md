@@ -2,12 +2,11 @@
 
 The Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects of each side. This basically means that some design choices are made that impose requirements on you in order to enable a lot of stuff being done "for free". Read along and you will see what this is all about.
 
- - requirement of specifying output type for view model to get view picked up.
- - upfront scanning + metadata enrichment.
- - conventional attacment.
+Our basic approach is to scan for files that are of relevance to FubuMVC.Spark. This is done in order to build up a model from metadata gathered from these files and their interrelations. The principal aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for more information.
+
  - package support.
 
-**Note:** We do not support all spark features that are mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - The general idea is support what we find most useful and natural in a FubuMVC environment. If you encounter some parts that are lacking then please feel free to contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
+**Note:** We do not support all features mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - The general idea is support what we find most useful and natural in a FubuMVC environment. If you encounter some parts that are lacking then please feel free to contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
 
 ## How to use it
 
