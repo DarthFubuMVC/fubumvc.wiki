@@ -15,7 +15,7 @@ The Spark support in FubuMVC is
  - Use spark directly.
  - Use spark as a package.
 
-# Working with views
+## Views
 
 Views are attached by their view model type (output type on action call). This means that you _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. ```<use viewmodel="full.type.name"/>```, and it is picked up if some action call has that output type.
 
@@ -29,7 +29,7 @@ This implies that you are free to organize your views by placing them in the sam
 
 [Mention diagnostics: what we log during bootstrapping]
 
-#Master pages
+## Master pages
 
   - Master page search algorithm:...
 
@@ -41,25 +41,25 @@ This implies that you are free to organize your views by placing them in the sam
 
   - Packages
 
-# Bindings
+## Bindings
   
    - Bindings search algorithm:...
    - Packages
    - Overrulings
 
-# Render strategies:
+## Render strategies:
 
  - Normal rendering - master page, if any, is used.
  - Nested rendering (invoked via Partial) - master less version is used.
  - Ajax request rendering - master less version is used.
  - Custom strategy... 
 
-# Configuration
+## Configuration
 
 - Parts that you can configure. [master name, bindings name, shared folder names] 
 - DSL
 
-#Caveats
+##Caveats
 
  - [Describe assembly name + view folder approach for namespace and its limitations]
 
@@ -71,7 +71,7 @@ This implies that you are free to organize your views by placing them in the sam
  
  - You need to specify full type name. We do not (currently) account for <use namespace=""/>.
 
-#Not supported
+##Not supported
 
  - Any other language, e.g. JS, than C# for spark views.
  - Including files with ```<include href="">``` in .spark views.
