@@ -7,7 +7,7 @@ The Spark support in FubuMVC is
  - Pluggability
  - ...
 
- - Note: We do not support all spark features that are mentioned in the [Spark Documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
+ - Note: We do not support all spark features that are mentioned in the [spark documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
 
 ## Working with views
 
