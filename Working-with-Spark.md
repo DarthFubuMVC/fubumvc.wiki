@@ -1,14 +1,13 @@
 # Working with Spark
 
-The Spark support in FubuMVC is
+The Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects of each side. This basically means that we have made some design choices that impose some requirements on you in order to enable a lot of "magic" for free. 
 
- - Conventional.
- - Allows for configuration
- - Pluggability
+ - requirement of specifying output type for view model to get view picked up.
+ - upfront scanning + metadata enrichment.
+ - conventional attacment.
+ - package support.
 
- - Note: We do not support all spark features that are mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking then please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
-
- - Package support.
+ - Note: We do not support all spark features that are mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking then please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
 
 ## How to use it
 
@@ -59,8 +58,8 @@ This implies that you are free to organize your views by placing them in the sam
 
 ## Configuration
 
-- Parts that you can configure. [master name, bindings name, shared folder names] 
-- DSL
+- Parts that you can configure via DSL [master name, bindings name, shared folder names] 
+- Pluggable parts you can replace...
 
 ##Caveats
 
