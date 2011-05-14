@@ -7,11 +7,11 @@ The Spark support in FubuMVC is
  - Pluggability
  - ...
 
- - Note: We do support all spark features that are mentioned in the [Spark Documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
+ - Note: We do not support all spark features that are mentioned in the [Spark Documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
 
 ## Working with views
 
-Views are attached by their view model type (output type on action call). This means you _need_ to specify the full type name of viewmodel in your .spark template, e.g. ```<use viewmodel="full.type.name"/>```, and it will be picked up if some action call has that output type.
+Views are attached by their view model type (output type on action call). This means that you _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. ```<use viewmodel="full.type.name"/>```, and it is picked up if some action call has that output type.
 
 Support for built-in view attachment conventions in FubuMVC (```IViewsForActionFilter```):
 
@@ -19,7 +19,9 @@ Support for built-in view attachment conventions in FubuMVC (```IViewsForActionF
   -  ```by_ViewModel_and_Namespace()```
   -  ```by_ViewModel()```
 
-This means that you can organize your views by placing them in the same folder as their corresponding controller or in a folder that contains all your views.
+This implies that you are free to organize your views by placing them in the same folder as their corresponding controller or in a folder that contains all your views, for instance.
+
+[Mention diagnostics: what we log during bootstrapping]
 
 ## Packages
 
@@ -58,9 +60,9 @@ This means that you can organize your views by placing them in the same folder a
 
 ##Caveats
 
- - As we don't know which assembly a controller of a view is named we assume that output type and controller are in the same assembly. This we use for the built-in IViewsForActionFilter conventions that rely on namespace knowledge.
+ - [Describe assembly name + view folder approach for namespace and its limitations]
 
- - If you have two output types with the same full name (edge case) then we do not attempt to create a viewtoken of it.
+ - If you have two output types with the same full name then we do not attempt to create a viewtoken of it. This is reported in the log.
  
  - Implicit master page is "Application.spark" - We will allow for DSL overruling on this.
  
