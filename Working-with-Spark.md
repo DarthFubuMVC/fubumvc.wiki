@@ -47,6 +47,7 @@ This implies that you are free to organize your views by placing them in the sam
 # Bindings
   
    - Bindings search algorithm:...
+   - Overrulings
 
 # Render strategies:
 
