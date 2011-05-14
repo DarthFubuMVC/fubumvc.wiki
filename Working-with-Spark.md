@@ -12,11 +12,11 @@ The Spark support in FubuMVC is
 
 ## How to use it
 
-There are two ways to enable Spark for your web application. You can either choose to use Spark directly by adding a project reference to the FubuMVC.Spark and specify the following in your `FubuRegistry` class:
+There are two ways to enable Spark for your web application. You can either choose to use Spark directly by adding a project reference to the FubuMVC.Spark and specify the following in of your `FubuRegistry` class:
 
     this.UseSpark();
 
-The second approach to enable Spark support is to install the Spark package into your web application - this approach does not require any explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package]
+The second approach to enable Spark support is to install the FubuMVC.Spark package into your web application - this approach does not require explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package]
 
 ## Views
 
