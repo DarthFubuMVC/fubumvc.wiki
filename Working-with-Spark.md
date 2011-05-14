@@ -9,12 +9,12 @@ The Spark support in FubuMVC is
 
  - Note: We do not support all spark features that are mentioned in the [spark documentation](http://sparkviewengine.com/documentation) - We have aimed to support what we find most useful in a FubuMVC environment. If you find some parts lacking please contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel).
 
-#How to use it
+##How to use it
 
  - Use spark directly.
  - Use spark as a package.
 
-## Working with views
+# Working with views
 
 Views are attached by their view model type (output type on action call). This means that you _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. ```<use viewmodel="full.type.name"/>```, and it is picked up if some action call has that output type.
 
@@ -28,13 +28,13 @@ This implies that you are free to organize your views by placing them in the sam
 
 [Mention diagnostics: what we log during bootstrapping]
 
-## Packages
+# Packages
 
  - Master page.
  - Bindings.
  - Conventions.
 
-##Master pages
+#Master pages
 
   - Master page search algorithm:...
 
@@ -44,23 +44,23 @@ This implies that you are free to organize your views by placing them in the sam
   - Explicit master page : ```<use master="Admininistration"/>```
   - Suppressing master page : ```<use master=""/>``` entails that no master page is used.
 
-## Bindings
+# Bindings
   
    - Bindings search algorithm:...
 
-## Render strategies:
+# Render strategies:
 
  - Normal rendering - master page, if any, is used.
  - Nested rendering (invoked via Partial) - master less version is used.
  - Ajax request rendering - master less version is used.
  - Custom strategy... 
 
-## Configuration
+# Configuration
 
 - Parts that you can configure. [master name, bindings name, shared folder names] 
 - DSL
 
-##Caveats
+#Caveats
 
  - [Describe assembly name + view folder approach for namespace and its limitations]
 
@@ -72,7 +72,7 @@ This implies that you are free to organize your views by placing them in the sam
  
  - You need to specify full type name. We do not (currently) account for <use namespace=""/>.
 
-##Not supported
+#Not supported
 
  - Any other language, e.g. JS, than C# for spark views.
  - Including files with ```<include href="">``` in .spark views.
