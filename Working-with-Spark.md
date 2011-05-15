@@ -51,19 +51,21 @@ Master pages should be located under a "Shared" folder - you have three ways of 
 
 The default search for a master page is to look for the nearest master template under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
 
-**Example 1:**
+**Example**
 
 ```
 ~/FeatureA/WizardA/ViewX.spark (1) => (4)
+...
 ~/FeatureB/WizardB/ViewY.spark (2) => (3)
 ~/FeatureB/WizardB/Shared/Application.spark (3)
+...
 ~/Shared/Application.spark (4)
 ```
 
 ###Packages
 When it comes to packages the approach is similar, just with a little twist. The search also includes the top-level shared folder in the web application.
 
- * Example:
+**Example**
 
 
 [TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many]
