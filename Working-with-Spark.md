@@ -28,13 +28,13 @@ Given that views are picked up by view model type enables support for built-in v
   -  `by_ViewModel_and_Namespace()`
   -  `by_ViewModel()`
 
-However, you are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
+You are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
 
 When a view is picked up by Fubu, a log of the "pick up" process is available in diagnostics (/_fubu/fulllog). The log records metadata enrichment about each view, e.g. which master page it uses, its view model and bindings available. 
 
 ## Master pages
 
-  - Master page search algorithm:...
+  - Master page search algorithm: [describe generally then package behavior]
 
   Master page declaration in your view:
 
@@ -46,7 +46,7 @@ When a view is picked up by Fubu, a log of the "pick up" process is available in
 
 ## Bindings
   
-   - Bindings search algorithm:...
+   - Bindings search algorithm:...[describe generally then package behavior]
    - Packages
    - Overrulings
 
