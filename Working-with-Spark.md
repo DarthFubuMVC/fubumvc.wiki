@@ -96,7 +96,11 @@ Bindings support for packages is as described above with the addition of that bi
 
 ## Special Spark Templates 
 
-Special Spark templates such as partials (_partial.spark), _global.spark and macros are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. The same applies to packages with the addition that partials in the application's root and top-level shared folders are also available. 
+Special Spark templates such as partials *_partial.spark*, *_global.spark* and macros are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. 
+
+###Packages
+
+The same applies to packages with the addition that partials in the application's root and top-level shared folders are also available. 
 
 ## Render Strategies:
 
