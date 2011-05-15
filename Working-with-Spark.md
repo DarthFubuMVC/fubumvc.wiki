@@ -30,9 +30,9 @@ The central piece in view attachment is the view model type (corresponding outpu
 
 Given that views are picked up by view model type enables support for built-in view attachment conventions in FubuMVC:
 
-  -  `by_ViewModel_and_Namespace_and_MethodName()`
-  -  `by_ViewModel_and_Namespace()`
-  -  `by_ViewModel()`
+ * `by_ViewModel_and_Namespace_and_MethodName()`
+ * `by_ViewModel_and_Namespace()`
+ * `by_ViewModel()`
 
 You are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
 
@@ -40,7 +40,7 @@ When views are registered by FubuMVC.Spark, a log that records the process is av
 
 ## Master Pages
 
-Master pages should be located under a **"Shared"** folder - you have three ways of specifying a master page for your view: 
+Master pages should be located under a "Shared" folder - you have three ways of specifying a master page for your view: 
 
   * Implicit master page : Assumes a template called **"Application.spark"** under a shared folder.
   
@@ -49,14 +49,13 @@ Master pages should be located under a **"Shared"** folder - you have three ways
   * Suppressing master page usage : **`<use master=""/>`** entails no master page being used.
 
 
-The default search for a master page is to look for the nearest master template under a folder called "Shared" in the ancestor path of the view. When the first master is found the search is done.
+The default search for a master page is to look for the nearest master template under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
 
  * Example:
 
-When it comes to packages the approach is similar, just with a little twist. The search also includes the top-level "Shared" folder in the web application.
+When it comes to packages the approach is similar, just with a little twist. The search also includes the top-level shared folder in the web application.
 
  * Example:
-
 
 
 [TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many]
@@ -69,9 +68,7 @@ We include support for being able to use multiple bindings for a view. This enta
 
 * Example:
 
-
 When we merge all bindings we find from a view's path some simple rules apply. When you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule bindings available in the ancestor path of a view. [Refine this]
-
 
 [Packages: works in similar spirit as with master pages]
 
