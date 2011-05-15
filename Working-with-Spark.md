@@ -13,15 +13,16 @@ Spark support encompasses both views from a web application and views from its i
 
 * Templates are not shared among packages.
 
-**Note** that we do not support all features mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - The general idea is support what we find most useful and natural in a FubuMVC environment. If you encounter some parts that are lacking then please feel free to contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
+**Note** that we do not support all features mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - The general idea is support what we find most useful and natural in a FubuMVC environment. 
+If you encounter some parts that are lacking then please feel free to contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
 
 ## How to use it
 
-In order to enable Spark support for your web application you have two choices. You can either choose to use FubuMVC.Spark by adding a project reference to it and specify the following in of your `FubuRegistry` class:
+In order to enable Spark support for your web application you have two choices. The first is to add a library reference to FubuMVC.Spark and specify the following in of your `FubuRegistry` class:
 
     this.UseSpark();
 
-The second approach is to install the FubuMVC.Spark package into your web application - this approach does not require explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package - or to get our provided package]
+The second approach is to use FubuMVC.Spark as a package into your web application - this approach does not require explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package - or to get our provided package]
 
 ## Views
 
@@ -37,28 +38,51 @@ You are free to organize your views at will. For instance, place them in the sam
 
 When views are registered by FubuMVC.Spark, a log that records the process is available from diagnostics (/_fubu/fulllog). The log records information about each view with regards to master page, view model and bindings available.
 
-## Master pages
+## Master Pages
 
-  - Master page search algorithm: [describe generally then package behavior]
+Master pages should be located under a **"Shared"** folder - you have three ways of specifying a master page for your view: 
 
-  Master page declaration in your view:
+  * Implicit master page : Assumes a template called **"Application.spark"** under a shared folder.
+  
+  * Explicit master page : E.g. **`<use master="Admininistration"/>`**.
+  
+  * Suppressing master page usage : **`<use master=""/>`** entails no master page being used.
 
-  - Implicit master page : Assumes "Application.spark".
-  - Explicit master page : E.g. `<use master="Admininistration"/>`
-  - Suppressing master page : `<use master=""/>` entails that no master page is used.
 
-  - Packages
+The default search for a master page is to look for the nearest master template under a folder called "Shared" in the ancestor path of the view. When the first master is found the search is done.
+
+ * Example:
+
+When it comes to packages the approach is similar, just with a little twist. The search also includes the top-level "Shared" folder in the web application.
+
+ * Example:
+
+
+
+[TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many]
 
 ## Bindings
-  
-   - Bindings search algorithm:...[describe generally then package behavior]
-   - Packages
-   - Overrulings
 
-## Render strategies:
+Placement of bindings files is similar to that of master pages, e.g. under a **Shared** folder. However, with bindings the search also includes the direct ancestor directories of a view's path.
+
+We include support for being able to use multiple bindings for a view. This entails the search for bindings does not halt with the first match as it would with master pages. 
+
+* Example:
+
+
+When we merge all bindings we find from a view's path some simple rules apply. When you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule bindings available in the ancestor path of a view. [Refine this]
+
+
+[Packages: works in similar spirit as with master pages]
+
+## Spark Partials 
+
+[As you would expect from Spark: Ancestor path from view + **Shared** in top-level for packages]
+
+## Render Strategies:
 
  - Normal rendering - master page, if any, is used.
- - Nested rendering (invoked via Partial) - master less version is used.
+ - Nested rendering (invoked via Partial) - master less version is used.
  - Ajax request rendering - master less version is used.
  - Custom strategy... 
 
@@ -82,6 +106,6 @@ When views are registered by FubuMVC.Spark, a log that records the process is av
 ## Not supported
 
  - We only support C# for view generated code.
- - Support for including files with `<include href="">` in ".spark" templates (medium effort needed).
- - Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported (low effort needed).
- - Caching in the form of <cache/> is not currently supported (low effort needed).
+ - No support for including files with `<include href="">` in ".spark" templates.
+ - Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
+ - Caching in the form of <cache/> is not currently supported.
