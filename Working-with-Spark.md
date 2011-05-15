@@ -62,6 +62,7 @@ The default search for a master page tries to locate the nearest one under folde
 ```
 
 ###Packages
+
 When it comes to packages the approach is similar as described earlier, just with a little twist. The search also includes the top-level shared folder in the web application. This means that if no master page is found in the package then the top-level shared folder in the web application is searched as well.
 
 **Example**
@@ -73,7 +74,7 @@ When it comes to packages the approach is similar as described earlier, just wit
 
 Placement of bindings files is similar to that of master pages, e.g. under a **Shared** folder. However, with bindings the search also includes direct ancestor directories of a view's path.
 
-We include support for being able to use multiple bindings for a view. This entails the search for bindings does not halt with the first match as it would with master pages.
+We include support for being able to use multiple bindings for a view, i.e. we merge all bindings we find. This entails the search for bindings does not halt with the first match as it would with master pages.
 
 **Example**
 
@@ -87,20 +88,25 @@ We include support for being able to use multiple bindings for a view. This enta
 ~/Shared/bindings.xml (5)
 ```
 
-When we merge all bindings we find from a view's path some simple rules apply. When you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule bindings available in the ancestor path of a view. [Refine this]
+When we merge all bindings reachable from a view's path some simple rules apply. If you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule binding definitions in the ancestor path of a view.
 
-[Packages: works in similar spirit as with master pages]
+Bindings support for packages is as described above with the addition of that bindings in the web application's root and in the top-level shared folder are available for a package view. 
 
 ## Spark Partials 
 
-[As you would expect from Spark: Ancestor path from view + **Shared** in top-level for packages]
+Spark partials (_partial.spark) are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. The same applies to packages with the addition that partials in the application's root and top-level shared folders are also available. 
 
 ## Render Strategies:
 
- - Normal rendering - master page, if any, is used.
- - Nested rendering (invoked via Partial) - master less version is used.
- - Ajax request rendering - master less version is used.
- - Custom strategy... 
+We support different ways of rendering a view. All views can be rendered in the following ways, depending on how they are requested:
+
+ * **Normal:** The view is requested normally, i.e. as a result of an action call invocation - the master page, if any, is used.
+
+ * **Nested:** The view is requested from within another view, e.g. invoked via Partial. In this setting the master less version of the view is used.
+
+ * **Ajax:** The view is requested from an AJAX request - master less version is used.
+
+[TODO: mention that we have pluggability for custom strategies]
 
 ## Configuration
 
