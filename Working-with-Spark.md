@@ -2,9 +2,10 @@
 
 The Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects of each side. This basically means that some design choices are made that impose requirements on you in order to enable a lot of stuff being done "for free". Read along and you will see what this is all about.
 
-Our basic approach is to scan for files that are of relevance to FubuMVC.Spark. This is done in order to build up a model from metadata gathered from these files and their interrelations. The principal aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for more information.
+Our basic approach is to scan for files that are of relevance to FubuMVC.Spark during bootstrapping of your web application. This is done in order to build up a model from metadata gathered from these files and their interrelations. The principal aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view, which effectively means that we require a `<use viewdata model="..."/>` from your part. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for the particulars.
 
- - package support.
+Our Spark support encompasses views from a web application and its packages. A web application with multiple packages entails some restrictions on how views are organized and picked up, i.e. some sort of isolation is needed. 
+We allow packages access to some dedicated "shared" folders in the web application for access to master page, bindings, macros and so on. However, we do not allow for packages to pick up templates from other packages in order to avoid conflicts. In the same spirit, a web application only picks up templates from its own folders and is isolated from views from packages.  
 
 **Note:** We do not support all features mentioned in the Spark [documentation](http://sparkviewengine.com/documentation) - The general idea is support what we find most useful and natural in a FubuMVC environment. If you encounter some parts that are lacking then please feel free to contact us on the [mailing list](https://groups.google.com/d/forum/fubumvc-devel) and we might be able to figure something out :)
 
