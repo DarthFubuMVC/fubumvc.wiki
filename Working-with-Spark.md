@@ -1,7 +1,7 @@
 # Working with Spark
 [[images/SparkLogo.png|frame]]
 
-Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects from each side. This means that some design choices are made that impose requirements on you in order to enable a lot of stuff being done "for free".
+Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects from each side. This approach has resulted in some design choices that impose requirements on you in order to enable a lot of stuff being done "for free".
 
 Our basic approach is to scan for files that are of relevance to FubuMVC.Spark during the bootstrapping of your web application. This is done in order to build up a model from metadata gathered from these files and their interrelations. The core aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view, i.e. we require a `<use viewdata model="..."/>` from your part. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for the particulars.
 
