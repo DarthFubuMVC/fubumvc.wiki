@@ -20,7 +20,7 @@ The second approach is to install the FubuMVC.Spark package into your web applic
 
 ## Views
 
-The central piece in view attachment is the view model type (corresponding output type on action call). You _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. `<use viewmodel="full.type.name"/>`, and it is picked up if some action call has that output type. [TODO: mention action less views (Josh)]
+The central piece in view attachment is the view model type (corresponding output type on action call). You _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. `<use viewmodel="full.type.name"/>`. This casues it to be picked up if some action call has that output type. [TODO: mention action less views (Josh)]
 
 Given that views are picked up by view model type enables support for built-in view attachment conventions in FubuMVC:
 
