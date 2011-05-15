@@ -28,7 +28,7 @@ Support for built-in view attachment conventions in FubuMVC:
   -  `by_ViewModel_and_Namespace()`
   -  `by_ViewModel()`
 
-You are free to organize your views by at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views.
+You are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
 
 [Mention diagnostics: what we log during bootstrapping - /_fubu/fulllog]
 
