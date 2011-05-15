@@ -1,11 +1,9 @@
 # Working with Spark
 [[images/SparkLogo.png|frame]]
 
-Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. 
+Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a metadata model. This model holds information about the files and their interrelations. 
 
-In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a metadata model. This model holds information about the files and their interrelations. 
-
-The templates we define as valid views for action calls have a view model type specified. Thus, the _reliance_ on being able to deduce the view model of a Spark view is crucial. We require that a **`<use viewdata model="..."/>`** is specified in the view. See the section about "Views" for the particulars.
+The templates we define as valid views for action calls have a view model type specified. Thus, the _reliance_ on being able to deduce the view model of a Spark view is crucial. We require that a **`<use viewdata model="..."/>`** is specified in a view. See the section about "Views" for the particulars.
 
 Spark support encompasses both views from a web application and views from its installed packages. A web application with multiple packages entails some restrictions on how views are organized and picked up, i.e. some sort of isolation is needed. In order to avoid template conflicts the following isolation rules are applied:
 
