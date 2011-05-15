@@ -49,7 +49,7 @@ Master pages should be located under a "Shared" folder - you have three ways of 
   * **Suppressing:** **`<use master=""/>`** entails no master page being used.
 
 
-The default search for a master page is to look for the nearest master template under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
+The default search for a master page tries to locate the nearest one under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
 
 **Example**
 
@@ -63,20 +63,30 @@ The default search for a master page is to look for the nearest master template 
 ```
 
 ###Packages
-When it comes to packages the approach is similar, just with a little twist. The search also includes the top-level shared folder in the web application.
+When it comes to packages the approach is similar as described earlier, just with a little twist. The search also includes the top-level shared folder in the web application. This means that if no master page is found in the package then the top-level shared folder in the web application is searched as well.
 
 **Example**
 
 
-[TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many]
+[TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many of these]
 
 ## Bindings
 
-Placement of bindings files is similar to that of master pages, e.g. under a **Shared** folder. However, with bindings the search also includes the direct ancestor directories of a view's path.
+Placement of bindings files is similar to that of master pages, e.g. under a **Shared** folder. However, with bindings the search also includes direct ancestor directories of a view's path.
 
-We include support for being able to use multiple bindings for a view. This entails the search for bindings does not halt with the first match as it would with master pages. 
+We include support for being able to use multiple bindings for a view. This entails the search for bindings does not halt with the first match as it would with master pages.
 
-* Example:
+**Example**
+
+```
+~/FeatureA/WizardA/ViewX.spark (1) => [(2) \(\cup\) (4) \(\cup\) (5)]
+~/FeatureA/WizardA/bindings.xml (2)
+...
+~/FeatureB/WizardB/ViewY.spark (3) => [(4) \(\cup\) (5)]
+~/FeatureB/bindings.xml (4)
+...
+~/Shared/bindings.xml (5)
+```
 
 When we merge all bindings we find from a view's path some simple rules apply. When you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule bindings available in the ancestor path of a view. [Refine this]
 
