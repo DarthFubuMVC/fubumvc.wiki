@@ -74,8 +74,9 @@ You are free to organize your views at will. For instance, place them in the sam
  
  - You need to specify full type name. We do not (currently) account for `<use namespace="..."/>`.
 
-##Not supported
+## Not supported
 
- - Any other language, e.g. JS, than C# for spark views.
- - Including files with `<include href="">` in .spark views.
- - Dynamic viewdata in the form of `<use viewdata Caption="string"/>`.
+ - We only support C# for view generated code.
+ - Support for including files with `<include href="">` in ".spark" templates (medium effort needed).
+ - Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported (low effort needed).
+ - Caching in the form of <cache/> is not currently supported (low effort needed).
