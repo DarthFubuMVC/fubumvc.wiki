@@ -1,7 +1,7 @@
 # Working with Spark
 [[images/SparkLogo.png|frame]]
 
-Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a metadata model. This model holds information about the files and their interrelations. 
+Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a semantic model. This model holds information about these files and their interrelations. 
 
 The templates we define as valid views for action calls have a view model type specified. Thus, the _reliance_ on being able to deduce the view model of a Spark view is crucial. We require that a **`<use viewdata model="..."/>`** is specified in a view. See the section about "Views" for the particulars.
 
@@ -26,7 +26,7 @@ The second approach is to use FubuMVC.Spark as a package into your web applicati
 
 ## Views
 
-The central piece in view attachment is the view model type (corresponding output type on action call). We require that you specify the _full type name_ of a view model in your view, e.g. **`<use viewmodel="full.type.name"/>`**. This causes it to be picked up _if_ some action call has that output type. [TODO: mention action less views (Josh)]
+The central piece in view attachment is the view model type (corresponding output type on action call). We require that you specify the _full type name_ of a view model in your view, e.g. **`<use viewmodel="full.type.name"/>`**. This causes it to be picked up _if_ some action call has that output type.
 
 Given that views are picked up by view model type enables support for built-in view attachment conventions in FubuMVC:
 
@@ -48,7 +48,7 @@ Master pages should be located under a "Shared" folder - you have three ways of 
   
   * **Suppressing:** **`<use master=""/>`** entails no master page being used.
 
-The default search for a master page tries to locate the nearest one under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
+The default search for a master page tries to locate the nearest one under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done. If no master page is found for a view then it is rendered without one.
 
 **Example**
 
@@ -90,11 +90,13 @@ We include support for being able to use multiple bindings for a view, i.e. we m
 
 When we merge all bindings reachable from a view's path some simple rules apply. If you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule binding definitions in the ancestor path of a view.
 
+###Packages
+
 Bindings support for packages is as described above with the addition of that bindings in the web application's root and in the top-level shared folder are available for a package view. 
 
-## Spark Partials 
+## Special Spark Templates 
 
-Spark partials (_partial.spark) are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. The same applies to packages with the addition that partials in the application's root and top-level shared folders are also available. 
+Special Spark templates such as partials (_partial.spark), _global.spark and macros are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. The same applies to packages with the addition that partials in the application's root and top-level shared folders are also available. 
 
 ## Render Strategies:
 
