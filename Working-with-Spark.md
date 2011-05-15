@@ -1,9 +1,9 @@
 # Working with Spark
 [[images/SparkLogo.png|frame]]
 
-Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects from each side. This means that some design choices are made that impose requirements on you in order to enable a lot of stuff being done "for free". Read along and you will see what this is all about.
+Spark support in FubuMVC works in a way that allows FubuMVC to behave as it should yet retaining most of the awesomeness from the Spark view engine - In other words, an attempt to bring the best aspects from each side. This means that some design choices are made that impose requirements on you in order to enable a lot of stuff being done "for free".
 
-Our basic approach is to scan for files that are of relevance to FubuMVC.Spark during bootstrapping of your web application. This is done in order to build up a model from metadata gathered from these files and their interrelations. The core aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view, i.e. we require a `<use viewdata model="..."/>` from your part. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for the particulars.
+Our basic approach is to scan for files that are of relevance to FubuMVC.Spark during the bootstrapping of your web application. This is done in order to build up a model from metadata gathered from these files and their interrelations. The core aspect of this metadata enrichment is our _reliance_ on being able to deduce the view model of a Spark view, i.e. we require a `<use viewdata model="..."/>` from your part. This is crucial in order to have views picked up and attached conventionally by FubuMVC, see the section about "Views" for the particulars.
 
 Our Spark support encompasses views from a web application and its packages. A web application with multiple packages entails some restrictions on how views are organized and picked up, i.e. some sort of isolation is needed. 
 We allow packages access to some dedicated "shared" folders in the web application for access to master page, bindings, macros and so on. However, we do not allow for packages to pick up templates from other packages in order to avoid conflicts. A web application only picks up templates from its own folders and is isolated from views from packages.  
@@ -16,21 +16,21 @@ In order to enable Spark support for your web application you have two choices. 
 
     this.UseSpark();
 
-The second approach is to install the FubuMVC.Spark package into your web application - this approach does not require explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package]
+The second approach is to install the FubuMVC.Spark package into your web application - this approach does not require explicit reference to the FubuMVC.Spark project nor changes to your `FubuRegistry`. [TODO: clarify steps to create and/or use a package - or to get our provided package]
 
 ## Views
 
-Views are attached by their view model type (output type on action call). This means that you _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. `<use viewmodel="full.type.name"/>`, and it is picked up if some action call has that output type.
+Views are attached by their view model type (output type on action call). You _need_ to specify the full type name of viewmodel in your ".spark" template, e.g. `<use viewmodel="full.type.name"/>`, and it is picked up if some action call has that output type. [TODO: mention action less views (Josh)]
 
-Support for built-in view attachment conventions in FubuMVC:
+Given that views are picked up by view model type enables support for built-in view attachment conventions in FubuMVC:
 
   -  `by_ViewModel_and_Namespace_and_MethodName()`
   -  `by_ViewModel_and_Namespace()`
   -  `by_ViewModel()`
 
-You are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
+However, you are free to organize your views at will. For instance, place them in the same folder as their corresponding controller or in a folder that contains all your views. If you have multiple views with same view model type then placement of your ".spark" matters.
 
-[Mention diagnostics: what we log during bootstrapping - /_fubu/fulllog]
+When a view is picked up by Fubu, a log of the "pick up" process is available in diagnostics (/_fubu/fulllog). The log records metadata enrichment about each view, e.g. which master page it uses, its view model and bindings available. 
 
 ## Master pages
 
