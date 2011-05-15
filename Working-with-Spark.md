@@ -42,12 +42,11 @@ When views are registered by FubuMVC.Spark, a log that records the process is av
 
 Master pages should be located under a "Shared" folder - you have three ways of specifying a master page for your view: 
 
-  * **Implicit:** Assumes a template called **"Application.spark"** under a shared folder.
+  * **Implicit:** No usage of **`<use master="..."/>`** in the view assumes a template called **"Application.spark"** under a shared folder.
   
   * **Explicit:** E.g. **`<use master="Admininistration"/>`**.
   
   * **Suppressing:** **`<use master=""/>`** entails no master page being used.
-
 
 The default search for a master page tries to locate the nearest one under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done.
 
@@ -79,10 +78,10 @@ We include support for being able to use multiple bindings for a view. This enta
 **Example**
 
 ```
-~/FeatureA/WizardA/ViewX.spark (1) => [(2) \(\cup\) (4) \(\cup\) (5)]
+~/FeatureA/WizardA/ViewX.spark (1) => (2) \(\cup\) (4) \(\cup\) (5)
 ~/FeatureA/WizardA/bindings.xml (2)
 ...
-~/FeatureB/WizardB/ViewY.spark (3) => [(4) \(\cup\) (5)]
+~/FeatureB/WizardB/ViewY.spark (3) => (4) \(\cup\) (5)
 ~/FeatureB/bindings.xml (4)
 ...
 ~/Shared/bindings.xml (5)
