@@ -67,9 +67,9 @@ When it comes to packages the approach is similar as described earlier, just wit
 
 ### Configuration
 
-**Note** that currently we only look for a folder called "Shared" when searching for shared folders. This will soon be configurable by way of DSL where you can specify the name a shared folder, as well as the ability to specify different names for shared folders.
+**Note** that currently we only look for a folder called "Shared" when searching for shared folders. Soon this will be configurable by way of DSL where you can specify the name of a shared folder, as well as the ability to specify different names for shared folders.
 
-Moreover, the default master page name is assumed to be "Application.spark". Soon you will be able to configure this name via DSL.
+Moreover, the default master page name is assumed to be "Application.spark". Soon you are able to configure this name via DSL.
 
 ## Bindings
 
@@ -91,13 +91,14 @@ We include support for being able to use multiple bindings for a view, i.e. we m
 
 When we merge all bindings reachable from a view's path some simple rules apply. If you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule binding definitions in the ancestor path of a view.
 
-###Configuration
-
-**Note** that currently bindings are required to be named "bindings.xml". But soon you will be able to specify the name of the bindings through DSL.
-
 ###Packages
 
 Bindings support for packages is as described above with the addition of that bindings in the web application's root and in the top-level shared folder are available for a package view. 
+
+###Configuration
+
+**Note** that currently bindings are required to be named "bindings.xml". Soon you are able to specify the name of the bindings through the DSL.
+
 
 ## Special Spark Templates 
 
