@@ -100,9 +100,9 @@ Bindings support for packages is as described above with the addition of that bi
 **Note** that currently bindings are required to be named "bindings.xml". Soon you are able to specify the name of the bindings through the DSL.
 
 
-## Special Spark Templates 
+## Special Templates 
 
-Special Spark templates such as partials *_partial.spark*, *_global.spark* and macros are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. 
+Special templates such as *_partial.spark*, *_global.spark* and macros are located as you would normally expect, i.e. in the direct ancestor path folders and under shared folders. 
 
 ###Packages
 
