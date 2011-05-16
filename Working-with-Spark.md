@@ -40,7 +40,7 @@ When views are registered by FubuMVC.Spark, a log that records the process is av
 
 ## Master Pages
 
-Master pages should be located under a "Shared" folder - you have three ways of specifying a master page for your view: 
+Master pages should be located under a shared folder - you have three ways of specifying a master page for your view: 
 
   * **Implicit:** No usage of **`<use master="..."/>`** in the view assumes a template called **"Application.spark"** under a shared folder.
   
