@@ -51,6 +51,7 @@ Master pages should be located under a shared folder - you have three ways of sp
 The default search for a master page tries to locate the nearest one under folders called **"Shared"** in the ancestor path of the view. When the first master is found the search is done. If no master page is found for a view then it is rendered without one.
 
 **Examples**
+
 The examples below assume the default master, "Application.spark" and illustrate different possible selection scenarios of master pages.
 ```
 ~/FeatureA/WizardA/ViewX.spark (1) => (6)
