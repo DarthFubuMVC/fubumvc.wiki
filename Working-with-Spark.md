@@ -65,10 +65,11 @@ The default search for a master page tries to locate the nearest one under folde
 
 When it comes to packages the approach is similar as described earlier, just with a little twist. The search also includes the top-level shared folder in the web application. This means that if no master page is found in the package then the top-level shared folder in the web application is searched as well.
 
-**Example**
+### Configuration
 
+**Note** that currently we only look for a folder called "Shared" when searching for shared folders. This will soon be configurable by way of DSL where you can specify the name a shared folder, as well as the ability to specify different names for shared folders.
 
-[TODO: explain that "Shared" folder names will be configurable by way of DSL + you can have many of these]
+Moreover, the default master page name is assumed to be "Application.spark". Soon you will be able to configure this name via DSL.
 
 ## Bindings
 
@@ -89,6 +90,10 @@ We include support for being able to use multiple bindings for a view, i.e. we m
 ```
 
 When we merge all bindings reachable from a view's path some simple rules apply. If you have the same binding definitions in multiple bindings the most specific definitions wins. This implies you can overrule binding definitions in the ancestor path of a view.
+
+###Configuration
+
+**Note** that currently bindings are required to be named "bindings.xml". But soon you will be able to specify the name of the bindings through DSL.
 
 ###Packages
 
@@ -114,26 +119,24 @@ We support different ways of rendering a view. All views can be rendered in the 
 
 [TODO: mention that we have pluggability for custom strategies]
 
-## Configuration
+## Pluggability
 
-- Parts that you can configure via DSL [master name, bindings name, shared folder names] 
-- Pluggable parts you can replace...
+- Parts you can replace...
 
 ##Caveats
 
- - [Describe assembly name + view folder approach for namespace and its limitations]
+ * [Describe assembly name + view folder approach for namespace and its limitations]
 
- - If you have two output types with the same full type name then we do not attempt to create a viewtoken of it. This is reported in the log.
- 
- - Implicit master page is "Application.spark" - We will allow for DSL overruling on this.
- 
- - Currently we just look for bindings called "bindings.xml" - We will allow for DSL overruling.  
- 
- - You need to specify full type name. We do not (currently) account for `<use namespace="..."/>`.
+ * If you have two output types with the exact same assembly qualified name then we do not attempt to attach the view as we do not know which one to choose. When this occurs it is reported in the diagnostics log.
+   
+ * You need to specify full type name. We do not (currently) account for `<use namespace="..."/>`.
 
 ## Not supported
 
- - We only support C# for view generated code.
- - No support for including files with `<include href="">` in ".spark" templates.
- - Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
- - Caching in the form of <cache/> is not currently supported.
+* We only support C# generated view code. (not likely to change)
+
+* No support for including files with `<include href="">` in ".spark" templates.
+
+* Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
+
+* Caching in the form of <cache/> is not currently supported. (Will be added in a few days)
