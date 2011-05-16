@@ -63,7 +63,7 @@ The default search for a master page tries to locate the nearest one under folde
 
 ###Packages
 
-When it comes to packages the approach is similar as described earlier, just with a little twist. The search also includes the top-level shared folder in the web application. This means that if no master page is found in the package then the top-level shared folder in the web application is searched as well.
+When it comes to packages the approach is similar as described earlier, just with a little twist. The search also includes the top-level shared folder in the web application root. This means that if no master page is found in the package then the top-level shared folder in the web application is searched as well.
 
 ### Configuration
 
@@ -73,7 +73,7 @@ Moreover, the default master page name is assumed to be "Application.spark". Soo
 
 ## Bindings
 
-Placement of bindings files is similar to that of master pages, e.g. under a **Shared** folder. However, with bindings the search also includes direct ancestor directories of a view's path.
+Placement of bindings files is similar to that of master pages, e.g. under a shared folder. However, with bindings the search also includes direct ancestor directories of a view's path.
 
 We include support for being able to use multiple bindings for a view, i.e. we merge all bindings we find. This entails the search for bindings does not halt with the first match as it would with master pages.
 
