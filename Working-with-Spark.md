@@ -1,5 +1,5 @@
 # Working with Spark
-[[images/SparkLogo.png|frame|width=225px|float]]
+[[images/SparkLogo.png|frame|width=200px|float]]
 
 Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a semantic model. This model holds information about these files and their interrelations. 
 
