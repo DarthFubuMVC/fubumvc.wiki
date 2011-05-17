@@ -116,11 +116,11 @@ The same applies to packages with the addition that partials in the application'
 
 We support different ways of rendering a view. All views can be rendered in the following ways, depending on how they are requested:
 
- * **Normal:** The view is requested normally, i.e. as a result of an action call invocation - the master page, if any, is used.
+ * **Normal:** The view is requested normally, i.e. as a result of an action call invocation - the master, if any, is used.
 
- * **Nested:** The view is requested from within another view, e.g. invoked via Partial. In this setting the master less version of the view is used.
+ * **Nested:** The view is requested from within another view, e.g. invoked via Partial - no master used.
 
- * **Ajax:** The view is requested from an AJAX request - master less version is used.
+ * **Ajax:** The view is requested from an AJAX request - no master used.
 
 [TODO: mention that we have pluggability for custom strategies]
 
@@ -138,10 +138,10 @@ We support different ways of rendering a view. All views can be rendered in the 
 
 ## Not supported
 
-* We only support C# generated view code. (not likely to change)
+* We only support C# generated view code.
 
 * No support for including files with `<include href="">` in ".spark" templates.
 
 * Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
 
-* Caching in the form of <cache/> is not currently supported. (Will be added in a few days)
+* Caching in the form of `<cache/>` is not currently supported. (Will be added in a few days)
