@@ -17,11 +17,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 ### TODO
 1. Review of all the Http abstractions
-1. Split the repository
-    2. FubuCore & FubuLocalization
-    3. FubuFastPack
-    4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
-    5. FubuValidation and FubuMVC.Validation package
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
 15. Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
@@ -73,6 +68,11 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Pull Packaging into the new "Bottles" project and repository
 * Remove Webforms support to a new project
 * Type scanning for service registrations.  Basically putting StructureMap's AssemblyScanner over FubuRegistry for IoC neutral way of registering services
+* Split the repository
+    2. FubuCore & FubuLocalization
+    3. FubuFastPack
+    4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
+    5. FubuValidation and FubuMVC.Validation package
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
