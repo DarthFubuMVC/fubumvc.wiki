@@ -49,7 +49,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
 27. Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
 28. Eliminate all the TODO's in the codebase
-29. Deal with any ignored tests.  Eliminate them if they don't add any value
 30. Add StoryTeller tests to the CI build.  
 31. Review all FubuRegistry public API's
 32. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection
@@ -73,6 +72,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     3. FubuFastPack
     4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
     5. FubuValidation and FubuMVC.Validation package
+* Deal with any ignored tests.  Eliminate them if they don't add any value
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
