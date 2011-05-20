@@ -14,18 +14,21 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. Review all FubuRegistry public API's **Jeremy**
 
 ### TODO
+1. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection **This is here because I think it's necessary to lock down the model binding API**
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
-15. Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
+1. Nuget-ify and release FubuSpark
 20.	Guides
     1.	Model binding
     1.	Working with Routes and Url's
+    1.  HtmlTags (?)
     1.	Html conventions
+    1.  Ajax Endpoints and Conneg
     1.	Action discovery
     1.	Working with BehaviorGraph
     1.	“Filters”
     1.	Building custom Behaviors
-    1.	Bootstrapping and application
+    1.	Bootstrapping an application
     1.	Authorization
     1.	Navigation
     1.	IoC integration
@@ -34,8 +37,8 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     1.	Validation integration
     1.	Html helpers
 28. Eliminate all the TODO's in the codebase 
-32. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection
-33. Add a shortcut for easier conversion registration to FubuRegistry
+
+
 
 
 
@@ -76,6 +79,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
 * Review of all the Http abstractions
 * Add StoryTeller tests to the CI build. 
+* Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
 
 ##Medium Term
 1.	Redo the Url/Route conventions (???)
