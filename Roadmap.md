@@ -5,27 +5,21 @@
 Right now, the thinking is that we'll make a public beta release at the end of April 2011 and the official 1.0 release around June 1, 2011.
 
 ### In progress
-1. New solution / new project / new package project “warmup” commands **Sam Merrell**
-1. Fubu "Continuous Delivery" recipes based on "Bottles" (the packaging) ** Team Dovetail **
-1. Spark cleanup ** Josh Arnold, Alex, Jaime **
-1. Release HtmlTags 1.0 ** In progress (Josh Flanagan) **
-1.	Mono CI build. **Alex / Dale**
-1.	Improved Diagnostics Package ** Josh Arnold **
-1.	Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
-1.	Add Xml comments to all public API’s ** Jeremy **
- **
+
+1. Spark cleanup **Alex, Jaime**
+1. Release HtmlTags 1.0 **In progress (Josh Flanagan)**
+1. Mono CI build. **Alex / Dale**
+1. Improved Diagnostics Package **Josh Arnold**
+1. Add Xml comments to all public API’s **Jeremy**
+1. Review all FubuRegistry public API's **Jeremy**
 
 ### TODO
-1. Review of all the Http abstractions
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
 15. Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
-17. Razor support -- pending the Spark cleanup work so we can reuse the pattern
-18.	Documentation!!!
 20.	Guides
     1.	Model binding
-    1.	Url / Route conventions
-    1.	Url resolution
+    1.	Working with Routes and Url's
     1.	Html conventions
     1.	Action discovery
     1.	Working with BehaviorGraph
@@ -39,21 +33,11 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     1.	Localization
     1.	Validation integration
     1.	Html helpers
-21.	Flesh out default conventions for routes, html conventions, action selection. FubuRegistry on a new project should be as empty as possible
-22.	Script Manager improvements
-    1.	“PageScript” -- automatically push PageScript("name.js") to the bottom of the dep. graph
-    1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
-    1.  option to validate the script graph (make sure files it refers to exist)
-24.	StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.
-25.	Improve test coverage
-26.	Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
-27. Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
-28. Eliminate all the TODO's in the codebase
-30. Add StoryTeller tests to the CI build.  
-31. Review all FubuRegistry public API's
+28. Eliminate all the TODO's in the codebase 
 32. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection
 33. Add a shortcut for easier conversion registration to FubuRegistry
-34. Fix conversion problems with CurrentRequest in model binding
+
+
 
 ### Completed
 * Dovetail team to convert “blue” codebase to FubuValidation
@@ -73,13 +57,25 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     4. FubuMVC:  FubuMVC.Core, spark integration, StructureMap integration
     5. FubuValidation and FubuMVC.Validation package
 * Deal with any ignored tests.  Eliminate them if they don't add any value
+* Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
+* Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
 * IoC integration guidelines and acceptance tests
 * Windsor integration
-
-
+* New solution / new project / new package project “warmup” commands **Sam Merrell**
+* Fubu "Continuous Delivery" recipes based on "Bottles" (the packaging) **Team Dovetail (in progress, but not trying to do this for 1.0)**
+* Razor support -- pending the Spark cleanup work so we can reuse the pattern
+* StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.  **Not going to happen until StoryTeller is easier to work with -- Jeremy**
+* Flesh out default conventions for routes, html conventions, action selection. FubuRegistry on a new project should be as empty as possible
+* Script Manager improvements
+    1.	“PageScript” -- automatically push PageScript("name.js") to the bottom of the dep. graph
+    1.	Localization script.  I.e., use scriptname.en-us.js or scriptname.en-gb.js
+    1.  option to validate the script graph (make sure files it refers to exist)
+* Revisit the "FubuContinuation / Redirectable" model.  Maybe an "InterceptedActionCall"?
+* Review of all the Http abstractions
+* Add StoryTeller tests to the CI build. 
 
 ##Medium Term
 1.	Redo the Url/Route conventions (???)
