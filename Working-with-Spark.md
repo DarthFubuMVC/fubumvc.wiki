@@ -143,5 +143,3 @@ We support different ways of rendering a view. All views can be rendered in the 
 * No support for including files with `<include href="">` in ".spark" templates.
 
 * Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
-
-* Caching in the form of `<cache/>` is not currently supported. (Will be added in a few days)
