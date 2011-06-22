@@ -68,7 +68,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
 * IoC integration guidelines and acceptance tests
 * Windsor integration
-* New solution / new project / new package project “warmup” commands **Sam Merrell**
+* New solution / new project / new package project “warmup” commands **Sam Merrell / Jason Staten**
 * Fubu "Continuous Delivery" recipes based on "Bottles" (the packaging) **Team Dovetail (in progress, but not trying to do this for 1.0)**
 * Razor support -- pending the Spark cleanup work so we can reuse the pattern
 * StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.  **Not going to happen until StoryTeller is easier to work with -- Jeremy**
