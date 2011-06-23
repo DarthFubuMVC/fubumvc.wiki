@@ -6,10 +6,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 ### In progress
 
-1. Spark cleanup **Alex, Jaime**
 1. Release HtmlTags 1.0 **In progress (Josh Flanagan)**
+1. Improved Diagnostics Package **Josh Arnold** -- Finishing up html conventions
 1. Mono CI build. **Alex / Dale**
-1. Improved Diagnostics Package **Josh Arnold** -- Pending ActionLess View rework
 1. Add Xml comments to all public API’s **Jeremy**
 1. Review all FubuRegistry public API's **Jeremy**
 
@@ -17,8 +16,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection **This is here because I think it's necessary to lock down the model binding API**
 11. Release FubuCore 1.0
 12. Release Bottles 1.0
-1. Nuget-ify and release FubuSpark
-1. ActionLess Views
 20.	Guides
     1.	Model binding
     1.	Working with Routes and Url's
@@ -44,6 +41,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 
 ### Completed
+* ActionLess Views
+* Spark cleanup
+* Nuget-ify and release FubuSpark
 * Dovetail team to convert “blue” codebase to FubuValidation
 * Move Dovetail  “crud” infrastructure to FubuFastPack
 * Clean up BehaviorGraph / ObjectDef based on feedback from the FubuFastPack work
