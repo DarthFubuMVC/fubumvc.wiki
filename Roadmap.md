@@ -6,11 +6,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 ### In progress
 
-1. Release HtmlTags 1.0 **In progress (Josh Flanagan)**
-1. Improved Diagnostics Package **Josh Arnold** -- Finishing up html conventions
-1. Mono CI build. **Alex / Dale**
-1. Add Xml comments to all public API’s **Jeremy**
-1. Review all FubuRegistry public API's **Jeremy**
+1. Mono CI build. **Alex**
+1. Add Xml comments to all public API’s **Josh A**
+1. Review all FubuRegistry public API's **Josh A**
 
 ### TODO
 1. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection **This is here because I think it's necessary to lock down the model binding API**
@@ -38,9 +36,9 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 
 
-
-
 ### Completed
+* Improved Diagnostics Package
+* Release HtmlTags 1.0
 * ActionLess Views
 * Spark cleanup
 * Nuget-ify and release FubuSpark
