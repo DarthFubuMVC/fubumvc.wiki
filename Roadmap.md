@@ -9,7 +9,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 1. Mono CI build. **Alex**
 1. Add Xml comments to all public API’s **Josh A**
 1. Review all FubuRegistry public API's **Josh A**
-1. Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection **This is here because I think it's necessary to lock down the model binding API**
 
 ### TODO
 11. Release FubuCore 1.0
@@ -37,6 +36,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 
 
 ### Completed
+* Improve the diagnostics for model binding to include PropertyEditor / ConversionFamily / ModelBinder selection **This is here because I think it's necessary to lock down the model binding API**
 * Improved Diagnostics Package
 * Release HtmlTags 1.0
 * ActionLess Views
