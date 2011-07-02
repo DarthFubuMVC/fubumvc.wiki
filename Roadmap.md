@@ -2,7 +2,7 @@
 
 ## Fubu 1.0 Release
 
-Right now, the thinking is that we'll make a public beta release at the end of April 2011 and the official 1.0 release around July 1, 2011.
+Right now, the thinking is that we'll make a public beta release at the end of April 2011 and the official 1.0 release around July 8, 2011
 
 ### In progress
 
