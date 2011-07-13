@@ -37,3 +37,7 @@
         * Which scripts were loaded, how, and from what file location
         * Requested scripts that could not be found
     * diagnostic page that lets you see what the script configuration picked up and app startup time
+
+## Crazy Ideas
+* Use the VS.Net script dependency mechanism as an additional way to declare dependencies (?)
+* Support require.js?  Dunno what this means right now.
