@@ -60,7 +60,6 @@ Right now, the thinking is that we'll make a public beta release at the end of A
     5. FubuValidation and FubuMVC.Validation package
 * Deal with any ignored tests.  Eliminate them if they don't add any value
 * Sample application(s).  FubuMusicStore?  FubuNerdDinner just doesn’t work very well
-* Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
 
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
@@ -79,6 +78,7 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 * Review of all the Http abstractions
 * Add StoryTeller tests to the CI build. 
 * Rename the InvokePartial API to eliminate confusion with Partial().  InvokePartial code sucks, but it serves its purpose.
+* Run FubuMVC via Mono XSP from a console app or embedded DLL.  “Fubu in a box”  ** Alex **
 
 ##Medium Term
 1.	Redo the Url/Route conventions (???)
