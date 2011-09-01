@@ -8,7 +8,7 @@ For more info, see the [Mailing List](https://groups.google.com/d/topic/fubumvc-
 
 _**TODO**_: Fill these sections out with an elevator pitch for each feature.
 
-1. Behavior Chains
+1. Behaviors
 1. Diagnostics
 1. Conventions / Policies
 1. Routing
