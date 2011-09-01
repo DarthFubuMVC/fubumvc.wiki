@@ -9,11 +9,12 @@ For more info, see the [Mailing List](https://groups.google.com/d/topic/fubumvc-
 _**TODO**_: Fill these sections out with an elevator pitch for each feature.
 
 1. Behavior Chains
+1. Diagnostics
 1. Conventions / Policies
 1. Routing
 1. Model Binding
 1. Configuration / Registration
-1. Diagnostics
+1. Bottles
 1. HtmlTags
 1. IoC Integration
-1. Bottles
+1. fubu.exe
