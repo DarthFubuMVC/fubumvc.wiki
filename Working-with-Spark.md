@@ -53,6 +53,7 @@ The default search for a master page tries to locate the nearest one under folde
 **Examples**
 
 The examples below assume the default master, "Application.spark" and illustrate different possible selection scenarios of master pages.
+
 ```
 ~/FeatureA/WizardA/ViewX.spark (1) => (6)
 ...
