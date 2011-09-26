@@ -6,3 +6,4 @@
 * Stagger like documentation package
 * Media reader support -- TBD
 * Multi-level projections, complex projections, projecting lists and/or hierarchy
+* Built in conventions?
