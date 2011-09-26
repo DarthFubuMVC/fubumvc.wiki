@@ -7,3 +7,5 @@
 * Media reader support -- TBD
 * Multi-level projections, complex projections, projecting lists and/or hierarchy
 * Built in conventions?
+* Deal with the AjaxRequest mode where the requested type is a lie, can't necessarily trust the accept type in this case
+* Integrating the Link rules with authorization, or vice versa
