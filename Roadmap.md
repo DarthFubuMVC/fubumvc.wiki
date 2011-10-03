@@ -2,18 +2,27 @@
 
 ## Fubu 1.0 Release
 
-Right now, the thinking is that we'll make a public beta release at the end of April 2011 and the official 1.0 release around July 8, 2011
+Updated from our discussion at Pablos. 
 
 ### In progress
 
-1. Mono CI build. **Alex**
-1. Add Xml comments to all public API’s **Josh A**
-1. Review all FubuRegistry public API's **Josh A**
+1. Advanced Diagnostics (Pending fixbundle branch) - Josh, Jeremy
+2. New Advanced Diagnostics Styles/Tweaks - Ryan, Dru, Josh
+3. Asset Pipeline - Jeremy
+4. ReSt / HATEOAS - Jeremy
+5. Conditional Behaviors - Ryan, Jeremy
+6. Fubu New (Pending Review) - Sam, Jason, Jeremy, Josh
 
 ### TODO
-11. Release FubuCore 1.0
-12. Release Bottles 1.0
-20.	Guides
+11. Navigation Refactoring (Josh, Dru/Jeremy?)
+12. Revisit HTTP Abstractions (with an eye towards OWIN)
+13. Extensible Advanced Diagnostics
+14. Asset Pipeline Diagnostics
+15. Revisit Bottles with an eye towards Topshelf (Dru)
+16. Diagnostics enhancements (convention/origin, action sources/origin)
+17. Release FubuCore 1.0
+18. Release Bottles 1.0
+20.	Guides/Documentation
     1.	Model binding
     1.	Working with Routes and Url's
     1.  HtmlTags (?)
@@ -64,10 +73,10 @@ Right now, the thinking is that we'll make a public beta release at the end of A
 ### Deferred 
 * FubuMVC.Validation package.  Reusable validation integration “recipes.”  Html conventions, BehaviorGraph conventions, pipeline integration.  Should be possible to swap other validation engines in later
 * IoC integration guidelines and acceptance tests
+* AutoFac integration
 * Windsor integration
-* New solution / new project / new package project “warmup” commands **Sam Merrell / Jason Staten**
 * Fubu "Continuous Delivery" recipes based on "Bottles" (the packaging) **Team Dovetail (in progress, but not trying to do this for 1.0)**
-* Razor support -- pending the Spark cleanup work so we can reuse the pattern
+* Razor support?
 * StoryTeller test coverage for all *major* features.  StoryTeller CI build.  Possibly switch to WebDriver / Selenium 2 to get browser matrix.  **Maybe** start FubuMVC.StoryTeller for reusable test infrastructure.  **Not going to happen until StoryTeller is easier to work with -- Jeremy**
 * Flesh out default conventions for routes, html conventions, action selection. FubuRegistry on a new project should be as empty as possible
 * Script Manager improvements
