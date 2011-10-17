@@ -12,6 +12,7 @@ Updated from our discussion at Pablos.
 4. ReSt / HATEOAS - Jeremy
 5. Conditional Behaviors - Ryan, Jeremy
 6. Fubu New (Pending Review) - Sam, Jason, Jeremy, Josh
+7. Add Xml comments to the public API (Paul Sanchez)
 
 ### TODO
 11. Navigation Refactoring (Josh, Dru/Jeremy?)
