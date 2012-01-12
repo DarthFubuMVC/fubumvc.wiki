@@ -97,3 +97,6 @@
     2. Conditional pipeline execution / redirects / transfers
     3. Wrappers
 
+# Task-Based Documentation
+* Wiring up Fubu to a Database
+* Validating input models w/ FubuMVC.Validation
