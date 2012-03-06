@@ -107,9 +107,6 @@ Both methods should include an integration test that will fail if the hook no lo
 ## FubuMVC policy that wires it all up
 
 ```csharp
-
-namespace DovetailCRM.Core.Extensibility.Assets
-{
     public class AssetExtensionPolicy : IConfigurationAction 
     {
         public void Configure(BehaviorGraph graph)
@@ -156,6 +153,9 @@ namespace DovetailCRM.Core.Extensibility.Assets
     }
 
 
+```
+
+```csharp
     public class AssetExtensionNode : BehaviorNode
     {
         private readonly BehaviorChain _chain;
@@ -182,6 +182,9 @@ namespace DovetailCRM.Core.Extensibility.Assets
             get { return BehaviorCategory.Wrapper;}
         }
     }
+```
+
+```csharp
     public class ConventionalAssetExtensionNode : BehaviorNode
     {
         private readonly string[] _assetNames;
@@ -210,6 +213,9 @@ namespace DovetailCRM.Core.Extensibility.Assets
             get { return BehaviorCategory.Wrapper; }
         }
     }
+```
+
+```csharp
     public class ConventionalAssetExtensionBehavior : BasicBehavior
     {
         private readonly Action<IAssetRequirements> _requirementsAction;
@@ -231,6 +237,9 @@ namespace DovetailCRM.Core.Extensibility.Assets
         }
     }
 
+```
+
+```csharp
     public class AssetExtensionBehavior : BasicBehavior
     {
         private readonly IAssetRequirements _requirements;
@@ -260,6 +269,5 @@ namespace DovetailCRM.Core.Extensibility.Assets
             return DoNext.Continue;
         }
     }
-}
+```
 
-``` 
