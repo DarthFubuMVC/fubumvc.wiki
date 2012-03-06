@@ -107,6 +107,7 @@ Both methods should include an integration test that will fail if the hook no lo
 ## FubuMVC policy that wires it all up
 
 ```csharp
+
 namespace DovetailCRM.Core.Extensibility.Assets
 {
     public class AssetExtensionPolicy : IConfigurationAction 
@@ -260,4 +261,5 @@ namespace DovetailCRM.Core.Extensibility.Assets
         }
     }
 }
+
 ``` 
