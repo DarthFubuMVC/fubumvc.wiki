@@ -3,7 +3,7 @@
 
 Spark support in FubuMVC works in a way that follows the FubuMVC mindset yet retains most of the good parts from Spark. In order to have views picked up and attached conventionally by FubuMVC we scan for all files that are of relevance to FubuMVC.Spark during the bootstrapping of a web application and build up a semantic model. This model holds information about these files and their interrelations. 
 
-The templates we define as valid views for action calls have a view model type specified. Thus, the _reliance_ on being able to deduce the view model of a Spark view is crucial. We require that a **`<use viewdata model="..."/>`** is specified in a view. See the section about "Views" for the particulars.
+The templates we define as valid views for action calls have a view model type specified. Thus, the _reliance_ on being able to deduce the view model of a Spark view is crucial. We require that a **`<viewdata model="..."/>`** is specified in a view. See the section about "Views" for the particulars.
 
 Spark support encompasses both views from a web application and views from its installed packages. A web application with multiple packages entails some restrictions on how views are organized and picked up, i.e. some sort of isolation is needed. In order to avoid template conflicts the following isolation rules are applied:
 
@@ -26,7 +26,7 @@ The second approach is to use FubuMVC.Spark as a package for your web applicatio
 
 ## Views
 
-The central piece in view attachment is the view model type (corresponding output type on action call). We require that you specify the _full type name_ of a view model in your view, e.g. **`<use viewmodel="full.type.name"/>`**. This causes it to be picked up _if_ some action call has that output type.
+The central piece in view attachment is the view model type (corresponding output type on action call). We require that you specify the _full type name_ of a view model in your view, e.g. **`<viewdata model="full.type.name"/>`**. This causes it to be picked up _if_ some action call has that output type.
 
 Given that views are picked up by view model type enables support for built-in view attachment conventions in FubuMVC:
 
@@ -143,4 +143,4 @@ We support different ways of rendering a view. All views can be rendered in the 
 
 * No support for including files with `<include href="">` in ".spark" templates.
 
-* Dynamic viewdata in the form of `<use viewdata Caption="string"/>` is currently not supported.
+* Dynamic viewdata in the form of `<viewdata Caption="string"/>` is currently not supported.
