@@ -5,6 +5,7 @@ I just get an error in chrome like the following:
 This XML file does not appear to have any style information associated with it. The document tree is shown below.
 ## A
 what your are seeing is the XML representation of your model because a view couldn't be located. That's part of the built-in content negotiation. If the model had any properties on it, you would see that data serialized as XML.
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/no_leWt-PYY)
 
 ## Q
@@ -12,7 +13,7 @@ What's the preferred way to order/reorder behaviors?
 ## A
 The "preferred" way is to use the Policies.Reorder method. Here's an example:
 
-registry.Policies.Reorder(x =>
+    registry.Policies.Reorder(x =>
 		    {
 			    x.WhatMustBeBefore = node => node is MyNode;
 			    x.WhatMustBeAfter = node => node is OutputNode;
@@ -20,12 +21,14 @@ registry.Policies.Reorder(x =>
 
 
 WhatMustBeBefore and WhatMustBeAfter are just Func<BehaviorNode, bool> for a simple match. You can do whatever you want there.
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/w3WHhyUjDRY)
 
 ## Q
 I made a typo in my Model declaration in a Spark view, and after correcting it, the application is still accessing the previously compiled version in my Temp ASP.NET Files directory. I've cleaned the directory out, recreated the file from scratch, but it's still trying to use the old model declaration.
 ## A
 Did you cycle IIS/IIS Express (or at least "touch" the web.config)? I believe that the model declaration is used during initial bootstrapping in wiring up which views go to which routes
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/UkVGZMWHOTE)
 
 ## Q
@@ -37,18 +40,21 @@ Runtime attaching, no, but you *can* attach multiple views to the same endpoint 
 Is there a way to invoke a partial without a model? Or can a partial take a dynamic or an IEnumerable<> as a model? It seems awkward to define an empty class just to have a typed partial view.
 ## A
 As for dynamic, that's just really not idiomatic Fubu.  To get any real advantage out of fubu on the view side you'd wanna be heavily utilizing html conventions and that means strong typed views.  Couldn't you just use Razor's own partial (forgive me, but I use Spark and don't know if Razor supports that) support to render a view w/o invoking a fubu partial at all? 
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/ZMpxTVMXwL4)
 
 ## Q
  when a user registers/creates a new account, I want to log them in automatically.
 ## A
 In your registration endpoint, you could take a dependency on IAuthenticationSession and use the MarkAuthenticated method. That will propagate throughout the authentication infrastructure (potentially sending down the appropriate cookies as well).
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/YbLKL-ROi8g)
 
 ## Q
 If a client sends me badly-formed json, the formatter throws an exception which is unhandled, so the service returns an HTTP 500 (Internal Server Error) error.  I would feel much better about returning an HTTP 400 error, since the problem was with the request and not with my handling of their request.
 ## A
 Your behavior that does the error catching/400 needs to be *before* the InputNode in the chain.
+
 [Source](https://groups.google.com/forum/#!topic/fubumvc-devel/NtWPgIKR4Bs)
 
 ## Q
@@ -61,7 +67,7 @@ if a user hits a url and he hasn't been authenticated yet, he's being redirected
 ## A
 We have on our login model a property of type string named ReturnUrl.  Fubu will wire this up when the login is loaded as long as there is a ReturnUrl in the querystring.  From there, on successful login we check if ReturnUrl is empty, if it is we redirect them to the home page, otherwise we redirect them to the ReturnUrl.
 
-public FubuContinuation Execute(SignInModel model)
+    public FubuContinuation Execute(SignInModel model)
         {
             var loggedin = _authenticationService.SignIn(model.UserName, model.Password, true);
 
@@ -77,19 +83,57 @@ public FubuContinuation Execute(SignInModel model)
 ## Q
 How do I add a new method a la DisplayFor?
 ## A
-namespace MyNamespace
-{
-    public static class FubuPageExtensions
+    namespace MyNamespace
     {
-        public static HtmlTag LinkTo(this IFubuPage page, string input)
+        public static class FubuPageExtensions
         {
-            return new LinkTag(input, "domain.tld?var={0}".ToFormat(input));
+            public static HtmlTag LinkTo(this IFubuPage page, string input)
+            {
+                return new LinkTag(input, "domain.tld?var={0}".ToFormat(input));
+            }
         }
     }
-}
 ...and in my spark view
 
 <use namespace="MyNamespace" />
 
-${this.LinkTo(Model.Something)}
+`${this.LinkTo(Model.Something)}`
+
 [Source](http://stackoverflow.com/questions/10412333/fubumvc-how-do-i-add-a-new-method-a-la-displayfor)
+
+## Q
+I am trying to use FubuMVC.Authentication nuget and am confused on how I would use a custom razor view for 
+the login page instead of the default login. 
+
+## A
+Create a login view that uses FubuMVC.Authentication.LoginRequest as your model.  Authentication will detect you have a route and use yours.  To handle the authentication portion, do the following:
+
+Create a class that inherits ILoginSuccessHandler.  Handle your login in the LoggedIn method.  You can take a dependency on IOutputWriter and just do a RedirectToUrl if all is good to your home page, or you can take a dependency on LoginSuccessHandler class itself and just call _loginSuccessHandler.LoggedIn(request) when successful.  Here is a gist of mine https://gist.github.com/4670722
+
+Make sure you register your ILoginSuccessHandler within your FubuRegistry like so: 
+
+   Services(x =>
+            {
+                x.ReplaceService<ILoginSuccessHandler, YourLoginSuccessHandler>();
+            });
+
+To be clear here, the only thing you *have* to do is create a view that uses FubuMVC.Authentication.LoginRequest as the model. The LoginSuccessHandler is just a way of customizing the authentication mechanism further.
+
+[Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/3dY7rTP3CV4)
+
+## Q
+I can't seem to get HTTP verb restriction working. I have a really simple action, something like:
+
+    public OutputModel PaymentInformation(InputModel data)
+    {
+       return new OutputModel();
+    }
+
+I want to restrict this endpoint to HTTP post, but when I change the method signature to ```OutputModel Post_PaymentInformation(InputModel data)```, I get a WebException: System.Web.HttpException: The HTTP verb POST used to access path '/v2/Archives/PaymentInfo' is not allowed.
+
+I want to ignore some of the namespace text, since it's just a general company namespace, but there's an element of the namespace that I want to preserve as part of the route -- this works perfectly until I add Post_
+
+## A
+That's a built in url convention.  If a method starts with "get_" or "post_" or "put_" or "delete_" (I think), FubuMVC will only use the method name to determine the Url with "_" considered to be the "/" character. So "Post_PaymentInformation" would give you Url:  /paymentinformation with an Http constraint of POST.
+
+[Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/MJnM1rOj9jM)
