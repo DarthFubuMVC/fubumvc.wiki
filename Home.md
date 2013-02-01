@@ -6,6 +6,11 @@ FubuMVC was originally created because of frustrations experienced when trying t
 
 * [Getting Started](https://github.com/DarthFubuMVC/fubumvc/wiki/Getting-Started)
 
+What we lack in documentation, we make up for in response time in our mailing list. We welcome EVERY question and have a vibrant community willing to answer
+questions at all hours of the day/night. 
+
+https://groups.google.com/forum/?fromgroups#!forum/fubumvc-devel
+
 ## So what makes it different?
 
 We encourage you to see for yourself. We leverage compositional architecture, semantic models, and hardcore conventions to cook up a lot of "black magic". This isn't the
@@ -13,17 +18,6 @@ kind of C# you see everyday.
 
 Want some proof? Check this out:
 http://lostechies.com/josharnold/2013/01/28/introducing-fubumvc-validation-for-real/
-
-## Where's the documentation?
-
-Yeah, we know. We've been criticized about this for a long time and it's still a problem. Here are some resources in the meantime:
-
-*http://mvc.fubu-project.org/getting-started/
-
-What we lack in documentation, we make up for in response time in our mailing list. We welcome EVERY question and have a vibrant community willing to answer
-questions at all hours of the day/night. 
-
-https://groups.google.com/forum/?fromgroups#!forum/fubumvc-devel
 
 ## Show me some examples
 
