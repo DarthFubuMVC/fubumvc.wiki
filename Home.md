@@ -1,7 +1,10 @@
 # FubuMVC
 
-FubuMVC was originally created because of frustrations experienced when trying to override functionality in some of the other MVC frameworks, because of frustrations with
-static typed languages, and because we wanted to do something truly different.
+FubuMVC was originally created because of frustrations experienced when trying to override functionality in some of the other MVC frameworks, because of frustrations with static typed languages, and because we wanted to do something truly different.
+
+## Documentation
+
+* [Getting Started](https://github.com/DarthFubuMVC/fubumvc/wiki/Getting-Started)
 
 ## So what makes it different?
 
