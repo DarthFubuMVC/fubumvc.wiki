@@ -1,15 +1,39 @@
 # FubuMVC
 
-The official FubuMVC Beta release is now available on Nuget.  See the [Getting Started][gettingstarted] guide to get started.
+FubuMVC was originally created because of frustrations experienced when trying to override functionality in some of the other MVC frameworks, because of frustrations with
+static typed languages, and because we wanted to do something truly different.
 
-This Wiki is under heavy construction and probably will be for quite a while.
+## So what makes it different?
 
-In the meantime, checkout the [[Roadmap]]
+We encourage you to see for yourself. We leverage compositional architecture, semantic models, and hardcore conventions to cook up a lot of "black magic". This isn't the
+kind of C# you see everyday.
 
-## Asset Pipeline
+Want some proof? Check this out:
+http://lostechies.com/josharnold/2013/01/28/introducing-fubumvc-validation-for-real/
 
-### Features
+## Where's the documentation?
 
-* [[Conventional Asset Hooks]]
+Yeah, we know. We've been criticized about this for a long time and it's still a problem. Here are some resources in the meantime:
 
-[gettingstarted]: http://readthedocs.org/docs/fubumvc/en/latest/intro/gettingstarted.html
+*http://mvc.fubu-project.org/getting-started/
+
+What we lack in documentation, we make up for in response time in our mailing list. We welcome EVERY question and have a vibrant community willing to answer
+questions at all hours of the day/night. 
+
+https://groups.google.com/forum/?fromgroups#!forum/fubumvc-devel
+
+## Show me some examples
+
+We have a working codebase that we're using for our documentation and screencasts. Take a look for an example of a barebones application:
+https://github.com/DarthFubuMVC/FubuInAction
+
+## How do I get started?
+
+The *easiest* way to get up and going is to install our FubuMVC.QuickStart.Spark package:
+
+> Install-Package FubuMVC.QuickStart.Spark
+
+Simply hit F5 and you'll be up and running. Welcome to the world of FubuMVC!  
+  
+  
+#### Looking for our contribution guides? [We moved them](https://github.com/DarthFubuMVC/fubumvc/wiki/Contribution-Guide).
