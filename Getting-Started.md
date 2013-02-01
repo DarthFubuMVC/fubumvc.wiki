@@ -15,7 +15,9 @@ Any public method on a class that we've identified as a controller is used. We h
 The default or "standard" that the Fubu team looks something like this:
 
 > get_something (/something) GET
+
 > get_something_else (/something/else) GET
+
 > post_something (/something) POST
 
 ## How do I use route params?
