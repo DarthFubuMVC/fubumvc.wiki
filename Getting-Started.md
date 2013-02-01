@@ -42,3 +42,5 @@ The fastest way to get started is running the following NuGet command:
 This will wire up the bootstrapping for you with our default policies. You will also have a simple Home route and the FubuMVC.Diagnostics package installed. 
 
 After running the application (F5), you can navigate to http://localhost:PORT/_fubu for more details about your application.
+
+### [Looking for more FAQ?](https://github.com/DarthFubuMVC/fubumvc/wiki/FAQ-digest)
