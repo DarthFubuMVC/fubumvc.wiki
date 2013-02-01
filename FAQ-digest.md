@@ -122,6 +122,14 @@ To be clear here, the only thing you *have* to do is create a view that uses Fub
 [Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/3dY7rTP3CV4)
 
 ## Q
+I'm having issues with differentiating between things that need to be authenticated, and others that simply need to be aware whether the current user is actually authenticated. The simplest example is that my top navigation is generated in my master spark view, which neither knows or cares about the current route: if the user is signed in, it shows links specific to that user (e.g. "my ...") and a logout link, whereas if they're not signed in I have signin/create account links.
+
+## A
+Personally, I would probably break out the login status to a partial with `this.Partial<LoginStatusInputModel>()`. I might also leverage model binding / property binder, and pull things from the `ISecurityContext`. This way username, and maybe IsAuthenticated are just simple values on your input model and makes testing cleaner IMO.
+
+I'd also push you to using the built in integration of authorization rules into the Link and FubuMVC.Navigation models.
+
+## Q
 I can't seem to get HTTP verb restriction working. I have a really simple action, something like:
 
     public OutputModel PaymentInformation(InputModel data)
