@@ -145,3 +145,15 @@ I want to ignore some of the namespace text, since it's just a general company n
 That's a built in url convention.  If a method starts with "get_" or "post_" or "put_" or "delete_" (I think), FubuMVC will only use the method name to determine the Url with "_" considered to be the "/" character. So "Post_PaymentInformation" would give you Url:  /paymentinformation with an Http constraint of POST.
 
 [Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/MJnM1rOj9jM)
+
+## Q
+I have some comma separated user input in which the customer wanted to support embedded commas, and I want to parse this CSV data.
+
+## A
+```
+   var tokenizer = new CsvTokenizer();
+   var values = tokenizer.Read(csvUserInput);
+```
+You can use the CsvReader (ICsvReader) to go through the entire model binding subsystem and get some SERIOUS power out of that reader: http://lostechies.com/josharnold/2012/10/19/model-binding-isnt-just-for-the-web/
+
+[Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/ZImss4Al5Xc)
