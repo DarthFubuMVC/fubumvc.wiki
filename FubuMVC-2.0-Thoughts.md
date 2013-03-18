@@ -6,3 +6,6 @@
 * Maybe, maybe, maybe find a way to "compile" views to have pre-built html convention/helper executions?
 * Support FieldInfo's in model binding -- BREAKING API change
 * Heavily restructure the underpinnings of the view engine support.  
+* Break the container abstraction and the BehaviorGraph model out of FubuMVC.Core where it's easier to reuse in things like FubuTransportation
+* Replace the ASP.Net routing with the faster implementation in Magnum
+* Break FubuCore.dll apart into its constituent pieces
