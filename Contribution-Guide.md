@@ -1,6 +1,6 @@
 ### Contributing to FubuMVC
 
-We welcome contributions.  To faciliate a smooth process for you and us, please read 
+We welcome contributions.  To facilitate a smooth process for you and us, please read 
 [Contributing to FubuMVC Guidelines](http://readthedocs.org/docs/fubumvc/en/latest/contribute/guidelines.html) 
 before you make any changes.
 
@@ -38,21 +38,3 @@ If you do not have ruby:
 
   * type: `echo // > src\CommonAssemblyInfo.cs`
 1. open src\FubuMVC.sln with Visual Studio and Build the solution
-
-### Setting up Sphinx
------------------
-
-Sphinx is a Python tool we use to create the FubuMVC documentation. It requires Python to be installed
-
-1. Install Python from [python.org](http://python.org/download) (Preferrably 2.7)
-1. Add Python to the PATH (i.e. c:\Python27)
-1. On 32 Bit Windows, skip this step. Follow these [instructions to get easy_install installed](http://pypi.python.org/pypi/setuptools)
-1. Then run `easy_install -U Sphinx`
-1. Add the Python /Scripts directory to the PATH (i.e. c:\Python27\Scripts)
-1. Then test that `sphinx-build` is available, and Sphinx is now installed
-
-Building the Documentation
---------------------------
-
-1. Run `rake docs:html`
-1. Open index.html from docs/build/
