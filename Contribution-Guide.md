@@ -6,10 +6,11 @@ before you make any changes.
 
 ### Building FubuMVC
 
+Note: FubuMVC's build requires bundler `gem install bundler`
+
 1. `git clone https://github.com/DarthFubuMVC/fubumvc.git`
 1. `cd fubumvc`
-1. `git submodule update --init`
-1. `gem install albacore --no-rdoc --no-ri`
+1. `bundle install`
 1. `rake compile`
 
 ### Why does `git status` show that all of my files are modified?
