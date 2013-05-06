@@ -201,6 +201,26 @@ Option 2 - Use a policy
     }
 ```
 
+## Q 
+How to add custom view attachment
+
+## A
+
+```
+
+  AlterSettings<ViewAttachmentPolicy>(views =>
+  {
+      //Add default policies
+      views.AddFilter(new ActionWithSameNameAndFolderAsViewReturnsViewModelType());
+      views.AddFilter(new ActionInSameFolderAsViewReturnsViewModelType());
+      views.AddFilter(new ActionReturnsViewModelType());
+
+      //Add custom policy
+      views.AddFilter(new CrudViewConvention());
+  });
+
+```
+
 
 
 
