@@ -157,3 +157,55 @@ I have some comma separated user input in which the customer wanted to support e
 You can use the CsvReader (ICsvReader) to go through the entire model binding subsystem and get some SERIOUS power out of that reader: http://lostechies.com/josharnold/2012/10/19/model-binding-isnt-just-for-the-web/
 
 [Source](https://groups.google.com/forum/?fromgroups=#!topic/fubumvc-devel/ZImss4Al5Xc)
+
+
+## Q
+How do I set the view profile for html conventions
+
+## A
+
+Option 1 - Use alter settings
+
+```
+  AlterSettings<ViewEngines>(views =>
+  {
+    views.IfTheViewMatches(token => token.Name() == "HerpDerp")
+      .SetTagProfileTo("HerpDerp");
+
+    //...
+  }
+```
+Option 2 - Use a policy
+
+```
+    [Policy]
+    public class ActionlessViewConvention : IConfigurationAction
+    {
+        public void Configure(BehaviorGraph graph)
+        {
+            var attachedViews = graph.Behaviors
+                .Where(x => x.HasOutput())
+                .SelectMany(x => x.Output.Writers.OfType<ViewNode>())
+                .Select(x => x.View).ToList();
+
+            var unattached = graph.Settings.Get<ViewEngines>().Views.Views.Where(x => x.ViewModel != null && !attachedViews.Contains(x));
+
+            unattached.Each(v =>
+            {
+                var chain = BehaviorChain.ForWriter(new ViewNode(v));
+                chain.IsPartialOnly = true;
+
+                graph.AddChain(chain);
+            });
+        }
+    }
+```
+
+
+
+
+
+
+  
+
+
