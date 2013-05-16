@@ -222,10 +222,12 @@ How to add custom view attachment
 ```
 
 
+## Q
+How can I query a request for validation rules in order to set HTML conventions?
 
-
+## A
+https://groups.google.com/forum/?hl=en&fromgroups#!topic/fubumvc-devel/9WHYYstKKFc
 
 
   
-
 
