@@ -228,6 +228,20 @@ How can I query a request for validation rules in order to set HTML conventions?
 ## A
 https://groups.google.com/forum/?hl=en&fromgroups#!topic/fubumvc-devel/9WHYYstKKFc
 
+## Q
+I'm attempting to prefix all routes within a namespace via a marker class. Is there a way to preserve the default policies (Endpoint suffix with parsing method and HTTP constraints) and just prefix the route name with something?
 
-  
+## A
+```
+[ConfigurationType(ConfigurationType.ModifyRoutes)] // THIS IS IMPORTANT!
+public class JoeyPrefixRoutes : IConfigurationAction
+{
+	public void Configure(BehaviorGraph graph)
+        {
+		// just reach into the BehaviorChain.Route property and change the pattern.
+       }
+}
+```
+And register in your FubuRegistry as `Policies.Add<JoeyPrefixRoutes>();`
 
+[Source](https://groups.google.com/forum/#!topic/fubumvc-devel/sCNNWtHr6Lc)
