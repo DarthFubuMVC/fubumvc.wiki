@@ -4,7 +4,7 @@ The FubuMVC 3.0 effort was mostly about consolidation of the still-used parts of
 
 The new topography is:
 
-* FubuMVC.Core - Contains what was FubuTransportation, FubuMVC.StructureMap, FubuMVC.Localization, FubuMVC.Authentication, FubuMVC.AntiForgery, FubuMVC.Json (Newtonsoft.Json is now the default), part of Bottles, and a replacement for FubuMVC.Instrumentation
+* FubuMVC.Core - Contains what was FubuTransportation, FubuMVC.StructureMap, FubuMVC.Localization, FubuMVC.Authentication, FubuMVC.AntiForgery, FubuMVC.Json (Newtonsoft.Json is now the default), part of Bottles, and a replacement for FubuMVC.Instrumentation. FubuMVC.Core also includes what was FubuValidation and FubuLocalization
 * FubuMVC.RavenDb -- What was FubuPersistence, FubuMVC.RavenDb, FubuTransportation.RavenDb, and FubuMVC.PersistedMembership
 * JasperService -- what was BottleServiceRunner. TopShelf adapter for FubuMVC 3 apps.
 
